@@ -6,7 +6,7 @@
 
 I build data science, data analysis, software engineering, and full-stack development projects, with reproducible local runs and explicit evaluation limits.
 
-**[All projects](CATALOG.md)** · [Project data](projects.json) · [Update this profile](CONTRIBUTING.md)
+**[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
 ## Selected work
 
@@ -17,14 +17,14 @@ I build data science, data analysis, software engineering, and full-stack develo
 <a href="https://github.com/victorhuii/exchange-matching-engine"><img src="https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png" alt="Exchange Matching Engine: Generated matching demo figure" width="440"></a>
 <p>C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.</p>
 <p><sub>Original implementation · Generated matching demo figure</sub></p>
-<p><a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://exchange-matching-engine.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/victorhuii/market-data-replay">Market Data Replay</a></h3>
 <a href="https://github.com/victorhuii/market-data-replay"><img src="https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png" alt="Market Data Replay: Generated benchmark figure" width="440"></a>
 <p>Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.</p>
 <p><sub>Original implementation · Generated benchmark figure</sub></p>
-<p><a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://market-data-replay.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 </tr>
 <tr>
@@ -33,14 +33,14 @@ I build data science, data analysis, software engineering, and full-stack develo
 <a href="https://github.com/victorhuii/walk-forward-lab"><img src="https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png" alt="Walk-Forward Lab: Generated historical evaluation figure" width="440"></a>
 <p>Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.</p>
 <p><sub>Original implementation · Generated historical evaluation figure</sub></p>
-<p><a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://walk-forward-lab.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation">MarsTerrain</a></h3>
 <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation"><img src="https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/assets/terrain-lab-desktop.png" alt="MarsTerrain: Actual interface screenshot" width="440"></a>
 <p>Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.</p>
 <p><sub>Original implementation · Actual interface screenshot · NASA/JPL-Caltech; AI4Mars</sub></p>
-<p><a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md">Evidence</a></p>
+<p><a href="https://mars-rover-terrain-segmentation.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md">Evidence</a></p>
 </td>
 </tr>
 <tr>
@@ -49,14 +49,14 @@ I build data science, data analysis, software engineering, and full-stack develo
 <a href="https://github.com/victorhuii/digit-sequence-cnn"><img src="https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png" alt="Digit Sequence CNN: Generated held-out prediction figure" width="440"></a>
 <p>CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.</p>
 <p><sub>Independent educational study · Generated held-out prediction figure</sub></p>
-<p><a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://digit-sequence-cnn.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/victorhuii/cross-language-search">Cross-language Search</a></h3>
 <a href="https://github.com/victorhuii/cross-language-search"><img src="https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png" alt="Cross-language Search: Generated retrieval evaluation figure" width="440"></a>
 <p>German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.</p>
 <p><sub>Independent educational study · Generated retrieval evaluation figure</sub></p>
-<p><a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://cross-language-search.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 </tr>
 </table>

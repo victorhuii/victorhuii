@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = ('Quant systems', 'Quant research', 'Machine learning', 'Local tools')
 OWNER = 'victorhuii'
 REQUIRED = {'repo', 'title', 'category', 'summary', 'stack', 'ownership', 'evidence',
-            'limitation', 'image', 'image_kind', 'architecture', 'decisions', 'portfolio'}
+            'limitation', 'image', 'image_kind', 'architecture', 'decisions', 'portfolio',
+            'deployment', 'demo_kind', 'demo_status'}
 FIELDS = REQUIRED | {'featured', 'live_demo', 'image_credit'}
 
 
@@ -30,7 +31,7 @@ def validate(projects):
         seen.add(repo.casefold())
         if p['category'] not in CATEGORIES:
             raise ValueError('unknown category')
-        for key in ('title', 'summary', 'ownership', 'evidence', 'limitation', 'image_kind', 'image_credit'):
+        for key in ('title', 'summary', 'ownership', 'evidence', 'limitation', 'image_kind', 'image_credit', 'demo_kind', 'demo_status'):
             value = p.get(key, '')
             if not isinstance(value, str) or len(value) > 600 or any(c in value for c in '\n\r|<>`[]'):
                 raise ValueError(f'unsafe or overlong {key}')
@@ -39,7 +40,7 @@ def validate(projects):
         stack = p['stack']
         if not isinstance(stack, list) or not stack or any(not isinstance(s, str) or not re.fullmatch(r'[\w .+#/-]{1,40}', s) for s in stack):
             raise ValueError('invalid stack')
-        for key in ('image', 'architecture', 'decisions', 'portfolio'):
+        for key in ('image', 'architecture', 'decisions', 'portfolio', 'deployment'):
             path = p[key]
             if not isinstance(path, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*', path) or '..' in path.split('/'):
                 raise ValueError(f'invalid relative {key} path')
@@ -71,7 +72,9 @@ def links(p):
     items = [f"[Code]({repo_url(p)})", f"[Architecture]({file_url(p, 'architecture')})",
              f"[Choices]({file_url(p, 'decisions')})", f"[Evidence]({file_url(p, 'portfolio')})"]
     if 'live_demo' in p:
-        items.append(f"[Demo]({p['live_demo']})")
+        label = 'View results demo' if p['demo_kind'] == 'Recorded results' else 'Open app'
+        items.append(f"[{label}]({p['live_demo']})")
+    items.append(f"[Hosting]({file_url(p, 'deployment')})")
     return ' · '.join(items)
 
 
@@ -86,7 +89,7 @@ def render(projects):
 
 I build data science, data analysis, software engineering, and full-stack development projects, with reproducible local runs and explicit evaluation limits.
 
-**[All projects](CATALOG.md)** · [Project data](projects.json) · [Update this profile](CONTRIBUTING.md)
+**[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
 ## Selected work
 
@@ -103,7 +106,7 @@ I build data science, data analysis, software engineering, and full-stack develo
         readme += f'<p>{e(p["summary"])}</p>\n<p><sub>{e(p["ownership"])} · {e(p["image_kind"])}'
         if p.get('image_credit'):
             readme += f' · {e(p["image_credit"])}'
-        readme += '</sub></p>\n<p>' + ' · '.join(f'<a href="{file_url(p,k)}">{label}</a>' for k,label in [('architecture','Architecture'),('decisions','Choices'),('portfolio','Evidence')]) + '</p>\n</td>\n'
+        readme += '</sub></p>\n<p>' + (f'<a href="{p["live_demo"]}">{"View results demo" if p["demo_kind"] == "Recorded results" else "Open app"}</a> · ' if 'live_demo' in p else '') + f'<a href="{file_url(p, "deployment")}">Demo setup</a> · ' + ' · '.join(f'<a href="{file_url(p,k)}">{label}</a>' for k,label in [('architecture','Architecture'),('decisions','Choices'),('portfolio','Evidence')]) + '</p>\n</td>\n'
         if i % 2 == 1 or i == len(featured)-1:
             readme += '</tr>\n'
     readme += '</table>\n\n## Project index\n\n'
@@ -132,7 +135,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
             catalog += links(p) + '\n\n'
             catalog += f'![{p["title"]}: {p["image_kind"]}]({image_url(p)})\n\n'
             catalog += f'*{p["image_kind"]}.' + (f' {p["image_credit"]}.' if p.get('image_credit') else '') + '*\n\n'
-            catalog += f'**Evidence:** {p["evidence"]}\n\n**Limit:** {p["limitation"]}\n\n</details>\n\n'
+            catalog += f'**Demo:** {p["demo_kind"]}. {p["demo_status"]}\n\n**Evidence:** {p["evidence"]}\n\n**Limit:** {p["limitation"]}\n\n</details>\n\n'
     return {'README.md': readme.rstrip()+'\n', 'CATALOG.md': catalog.rstrip()+'\n'}
 
 

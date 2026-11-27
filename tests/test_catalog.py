@@ -26,6 +26,18 @@ class CatalogTests(unittest.TestCase):
             self.assertIn(catalog.image_url(p),output['CATALOG.md'])
         self.assertEqual(output['README.md'].count('<td '),sum('featured' in p for p in self.projects))
 
+    def test_each_project_has_honest_demo_and_hosting_links(self):
+        output=catalog.render(self.projects)
+        for project in self.projects:
+            self.assertIn(catalog.file_url(project,'deployment'),output['CATALOG.md'])
+            self.assertIn(project['demo_status'],output['CATALOG.md'])
+            self.assertIn(project['demo_kind'],('Interactive app','Recorded results'))
+            if 'live_demo' in project:
+                self.assertIn(project['live_demo'],output['CATALOG.md'])
+        broken=copy.deepcopy(self.projects)
+        del broken[0]['deployment']
+        with self.assertRaises(ValueError):catalog.validate(broken)
+
     def test_rejects_case_insensitive_duplicates(self):
         self.projects.append(copy.deepcopy(self.projects[0]))
         self.projects[-1]['repo']=self.projects[0]['repo'].upper()

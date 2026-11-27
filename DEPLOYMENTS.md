@@ -1,0 +1,59 @@
+# Demo hosting and deployment readiness
+
+[Project catalog](CATALOG.md) · [Editable registry](projects.json)
+
+## What is ready
+
+Two existing Pages frontends responded HTTP 200: [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev/) and [MissionGuard](https://spacecraft-anomaly-project.pages.dev/). MissionGuard’s Render `/health`, `/channels` and `/models` endpoints responded successfully; its data responses allow the exact Pages origin through CORS. A health check does not establish uninterrupted service or browser/device correctness.
+
+The other 16 repositories now have published and HTTP-verified Cloudflare Pages demos. **Echo Canvas packages the interactive browser app. The other 15 package recorded evidence**, with clear labels and no broken buttons that pretend to run a missing backend. They do not replace the original local applications. All 18 verified demo URLs are in the project registry and catalog.
+
+## Pages alone
+
+- **MarsTerrain:** browser ONNX inference; already deployed.
+- **Echo Canvas:** geometry, editing, workers and audio stay in the browser; deployed.
+- **Recorded-result demos for the other research projects:** static figures, source links, engineering choices and evaluation limits. These need no server when published in this explicitly limited mode.
+
+## Full interactive application requirements
+
+| Project | Public demo mode | Full application backend | Setup |
+| --- | --- | --- | --- |
+| Exchange Matching Engine | [Recorded demo](https://exchange-matching-engine.pages.dev) | Python HTTP bridge plus compiled C++20 engine | [Guide](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md) |
+| Market Data Replay | [Recorded demo](https://market-data-replay.pages.dev) | None for the report; a native C++ job runner for uploaded captures | [Guide](https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md) |
+| Walk-Forward Lab | [Recorded demo](https://walk-forward-lab.pages.dev) | None for the report; Python batch worker for new studies | [Guide](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md) |
+| MarketLab | [Recorded demo](https://market-research-lab.pages.dev) | Python research/exchange service | [Guide](https://github.com/victorhuii/market-research-lab/blob/main/docs/DEPLOYMENT.md) |
+| Portfolio Risk Engine | [Recorded demo](https://portfolio-risk-engine-a7b.pages.dev) | None for the report; Python/NumPy API for custom portfolios | [Guide](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DEPLOYMENT.md) |
+| Optimal Execution Lab | [Recorded demo](https://optimal-execution-lab.pages.dev) | None for the report; Python/NumPy compute API for custom inputs | [Guide](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DEPLOYMENT.md) |
+| American Option Engine | [Recorded demo](https://american-option-engine.pages.dev) | None for the report; compiled C++ pricing worker for custom inputs | [Guide](https://github.com/victorhuii/american-option-engine/blob/main/docs/DEPLOYMENT.md) |
+| Tech Stock Lab | [Recorded demo](https://tech-stock-lab.pages.dev) | Python/pandas for the current date-filter API; optional browser port later | [Guide](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DEPLOYMENT.md) |
+| Disclosure Radar | [Recorded demo](https://disclosure-radar.pages.dev) | Python service and scheduled refresh worker | [Guide](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DEPLOYMENT.md) |
+| MarsTerrain | [Live demo](https://mars-rover-terrain-segmentation.pages.dev/) | None: ONNX Runtime Web executes the frozen model in the browser | [Guide](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md) |
+| MissionGuard | [Live demo](https://spacecraft-anomaly-project.pages.dev) | Existing FastAPI demo API; PyTorch only for full local research/inference | [Guide](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DEPLOYMENT.md) |
+| Digit Sequence CNN | [Recorded demo](https://digit-sequence-cnn.pages.dev) | Python/PyTorch inference service for new strips; browser ONNX would be a separate port | [Guide](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md) |
+| Boston Housing Lab | [Recorded demo](https://boston-housing-lab.pages.dev) | Python/scikit-learn service for custom historical predictions | [Guide](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md) |
+| Cross-language Search | [Recorded demo](https://cross-language-search.pages.dev) | Python search service for new queries | [Guide](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md) |
+| Disaster Message Lab | [Recorded demo](https://disaster-message-lab.pages.dev) | Python/scikit-learn inference service for new messages | [Guide](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md) |
+| Sentinel Workbench | [Recorded demo](https://sentinel-workbench-3ey.pages.dev) | Python scanner/workbench service for live scans and private notes | [Guide](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DEPLOYMENT.md) |
+| Echo Canvas Lab | [Interactive app](https://echo-canvas-lab.pages.dev) | None: geometry worker and Web Audio run in the browser | [Guide](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DEPLOYMENT.md) |
+| CrossBeam Review | [Recorded demo](https://crossbeam-review.pages.dev) | Python PDF/import/export and review API | [Guide](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/DEPLOYMENT.md) |
+
+## Production readiness boundary
+
+The generated static bundles contain public project evidence or browser-local app code. They have explicit output directories, checked relative asset links, a real 404 page, security headers, file-size checks and lightweight build CI. They do not contain credentials, raw training data, serialized models, databases or private uploads. Build steps do not train models or call paid services.
+
+The original Python HTTP servers are designed for loopback/local use. They are **not marked ready for public service deployment**. Moving them to `0.0.0.0` does not add tenant isolation, authentication, process management, persistent storage, resource limits or backups. The per-project guides list the specific work required for full Internet-facing functionality. Native C++ jobs need suitable worker/container hosting; static Pages does not run those binaries. A Workers port requires separate implementation and validation.
+
+Cross-language Search and Disaster Message Lab also retain documented unresolved data/artifact hosted-use rights. Their public packages use only already-public aggregate evidence. Clearing those rights and privately provisioning artifacts is required before hosting their full search/classification systems.
+
+## Update the published demos
+
+1. Authenticate locally with `npx wrangler login`, or connect the repository in the Cloudflare dashboard. Never paste a token into GitHub or the registry.
+2. Follow the project guide’s exact root, build command and output directory. Each repository has `wrangler.jsonc`; its build uses only the listed public assets.
+3. Deploy and check the **returned** HTTPS URL, assets, security headers and user paths. Keep the previous successful deployment available for rollback.
+4. Add that verified URL to the project’s `live_demo` in `projects.json`, set `demo_status` to `Deployment verified by HTTP`, and keep `demo_kind` as `Recorded results` for report sites. The profile workflow refreshes the index automatically.
+
+For Git-connected Pages, future pushes trigger builds. For direct uploads, publish a new build explicitly. The GitHub demo workflow validates and uploads a downloadable bundle; it does not itself authenticate to Cloudflare or deploy.
+
+Browser visual QA and actual-device listening were unavailable during this audit. A static build or healthy API cannot establish those checks. Cloudflare publishing access was available and the 16 new direct-upload deployments completed. Future direct-upload updates still require an authenticated local session.
+
+Sources: [Pages static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).

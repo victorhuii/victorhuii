@@ -17,7 +17,11 @@
     "limitation": "Synthetic local exchange; measured throughput is not production venue latency.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated matching demo figure",
-    "featured": 1
+    "featured": 1,
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://exchange-matching-engine.pages.dev"
   },
   {
     "repo": "market-data-replay",
@@ -36,7 +40,11 @@
     "limitation": "No live feed, PCAP parser or retransmission requester; checksum is not authentication.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated benchmark figure",
-    "featured": 2
+    "featured": 2,
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://market-data-replay.pages.dev"
   },
   {
     "repo": "walk-forward-lab",
@@ -56,7 +64,11 @@
     "limitation": "Research baskets are not directly investable; the published study does not establish a reliable edge.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated historical evaluation figure",
-    "featured": 3
+    "featured": 3,
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://walk-forward-lab.pages.dev"
   },
   {
     "repo": "market-research-lab",
@@ -74,7 +86,11 @@
     ],
     "limitation": "Synthetic demos and simulated fills are labeled; no real profitability claim.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://market-research-lab.pages.dev"
   },
   {
     "repo": "portfolio-risk-engine",
@@ -92,7 +108,11 @@
     ],
     "limitation": "Linear hypothetical exposures; no nonlinear instruments, funding, liquidity or formal ES backtest.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://portfolio-risk-engine-a7b.pages.dev"
   },
   {
     "repo": "optimal-execution-lab",
@@ -110,7 +130,11 @@
     ],
     "limitation": "Almgren-Chriss-inspired model variant with hypothetical coefficients and no broker execution.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://optimal-execution-lab.pages.dev"
   },
   {
     "repo": "american-option-engine",
@@ -128,7 +152,11 @@
     ],
     "limitation": "Constant-volatility puts only; no calibrated market quotes, discrete dividends or live pricing service.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://american-option-engine.pages.dev"
   },
   {
     "repo": "tech-stock-lab",
@@ -147,7 +175,11 @@
     ],
     "limitation": "Historical snapshot estimates, not stock recommendations or predictive trading results.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://tech-stock-lab.pages.dev"
   },
   {
     "repo": "disclosure-radar",
@@ -166,7 +198,11 @@
     ],
     "limitation": "Delayed and partial public disclosures; no inferred real-time trades or verified personal profits.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://disclosure-radar.pages.dev"
   },
   {
     "repo": "Mars-Rover-Terrain-Segmentation",
@@ -188,8 +224,11 @@
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Actual interface screenshot",
     "featured": 4,
-    "live_demo": "https://mars-rover-terrain-segmentation.pages.dev/",
-    "image_credit": "NASA/JPL-Caltech; AI4Mars"
+    "live_demo": "https://mars-rover-terrain-segmentation.pages.dev",
+    "image_credit": "NASA/JPL-Caltech; AI4Mars",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Interactive app",
+    "demo_status": "Deployment verified by HTTP"
   },
   {
     "repo": "Spacecraft-Anomaly-Project",
@@ -210,7 +249,10 @@
     "limitation": "Historical research, not an operational spacecraft monitoring or safety system.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Actual interface screenshot",
-    "live_demo": "https://spacecraft-anomaly-project.pages.dev"
+    "live_demo": "https://spacecraft-anomaly-project.pages.dev",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Interactive app",
+    "demo_status": "Deployment verified by HTTP"
   },
   {
     "repo": "digit-sequence-cnn",
@@ -229,7 +271,11 @@
     "limitation": "Fixed-width synthetic compositions; no unrestricted scene-text or real-world OCR claim.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated held-out prediction figure",
-    "featured": 5
+    "featured": 5,
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://digit-sequence-cnn.pages.dev"
   },
   {
     "repo": "boston-housing-lab",
@@ -248,7 +294,11 @@
     ],
     "limitation": "Retired, biased and top-coded historical dataset; teaching only, not a housing decision service.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://boston-housing-lab.pages.dev"
   },
   {
     "repo": "cross-language-search",
@@ -267,7 +317,11 @@
     "limitation": "Historical benchmark, long queries and modest sample; no state-of-the-art multilingual-search claim.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated retrieval evaluation figure",
-    "featured": 6
+    "featured": 6,
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://cross-language-search.pages.dev"
   },
   {
     "repo": "disaster-message-lab",
@@ -286,7 +340,11 @@
     ],
     "limitation": "English translated corpus and unsupported-label limits; no source copied from the unlicensed linked upstream repo.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://disaster-message-lab.pages.dev"
   },
   {
     "repo": "sentinel-workbench",
@@ -305,7 +363,11 @@
     ],
     "limitation": "MIT fork by Malik Bashaar Javaid and contributors; profile documents only the local extension.",
     "decisions": "workbench/docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "workbench/docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://sentinel-workbench-3ey.pages.dev"
   },
   {
     "repo": "echo-canvas-lab",
@@ -324,7 +386,11 @@
     ],
     "limitation": "Inspired by Kevin Yang; no verified upstream source or original award ownership claimed.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Interactive app",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://echo-canvas-lab.pages.dev"
   },
   {
     "repo": "crossbeam-review",
@@ -344,6 +410,10 @@
     ],
     "limitation": "MIT fork extension of Mike Brown’s CrossBeam; examples are fictional and exports remain drafts.",
     "decisions": "local_review/docs/DECISIONS.md",
-    "image_kind": "Generated result figure"
+    "image_kind": "Generated result figure",
+    "deployment": "local_review/docs/DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Deployment verified by HTTP",
+    "live_demo": "https://crossbeam-review.pages.dev"
   }
 ]
