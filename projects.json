@@ -16,7 +16,7 @@
     ],
     "limitation": "Synthetic local exchange; measured throughput is not production venue latency.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure",
+    "image_kind": "Generated matching demo figure",
     "featured": 1
   },
   {
@@ -35,7 +35,7 @@
     ],
     "limitation": "No live feed, PCAP parser or retransmission requester; checksum is not authentication.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure",
+    "image_kind": "Generated benchmark figure",
     "featured": 2
   },
   {
@@ -55,7 +55,7 @@
     ],
     "limitation": "Research baskets are not directly investable; the published study does not establish a reliable edge.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure",
+    "image_kind": "Generated historical evaluation figure",
     "featured": 3
   },
   {
@@ -228,7 +228,7 @@
     ],
     "limitation": "Fixed-width synthetic compositions; no unrestricted scene-text or real-world OCR claim.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure",
+    "image_kind": "Generated held-out prediction figure",
     "featured": 5
   },
   {
@@ -266,7 +266,7 @@
     ],
     "limitation": "Historical benchmark, long queries and modest sample; no state-of-the-art multilingual-search claim.",
     "decisions": "docs/DECISIONS.md",
-    "image_kind": "Generated result figure",
+    "image_kind": "Generated retrieval evaluation figure",
     "featured": 6
   },
   {
