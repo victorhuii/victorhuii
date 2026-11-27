@@ -20,9 +20,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 [Code](https://github.com/victorhuii/exchange-matching-engine) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md)
 
-![Exchange Matching Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png)
+![Exchange Matching Engine: Generated matching demo figure](https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png)
 
-*Generated result figure.*
+*Generated matching demo figure.*
 
 **Evidence:** Independent reference and bounded mixed-session recovery campaign.
 
@@ -35,9 +35,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 [Code](https://github.com/victorhuii/market-data-replay) · [Architecture](https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md)
 
-![Market Data Replay: Generated result figure](https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png)
+![Market Data Replay: Generated benchmark figure](https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png)
 
-*Generated result figure.*
+*Generated benchmark figure.*
 
 **Evidence:** Independent book reference, sanitizer checks, and allocation-failure rollback evidence.
 
@@ -77,9 +77,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 [Code](https://github.com/victorhuii/walk-forward-lab) · [Architecture](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md)
 
-![Walk-Forward Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png)
+![Walk-Forward Lab: Generated historical evaluation figure](https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png)
 
-*Generated result figure.*
+*Generated historical evaluation figure.*
 
 **Evidence:** Official-source historical study with an uncertain, cost-sensitive model advantage.
 
@@ -209,9 +209,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 [Code](https://github.com/victorhuii/digit-sequence-cnn) · [Architecture](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md)
 
-![Digit Sequence CNN: Generated result figure](https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png)
+![Digit Sequence CNN: Generated held-out prediction figure](https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png)
 
-*Generated result figure.*
+*Generated held-out prediction figure.*
 
 **Evidence:** 97.44% active-digit and 92.60% exact-sequence accuracy on 2,000 synthetic held-out strips.
 
@@ -239,9 +239,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 [Code](https://github.com/victorhuii/cross-language-search) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md)
 
-![Cross-language Search: Generated result figure](https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png)
+![Cross-language Search: Generated retrieval evaluation figure](https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png)
 
-*Generated result figure.*
+*Generated retrieval evaluation figure.*
 
 **Evidence:** 100 held-out queries; translation-expansion relevance and latency tradeoffs.
 
