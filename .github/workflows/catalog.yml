@@ -1,0 +1,51 @@
+name: Project catalog
+on:
+  push:
+    branches: [main]
+    paths:
+      - projects.json
+      - scripts/**
+      - tests/**
+      - README.md
+      - CATALOG.md
+      - .github/workflows/catalog.yml
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Validate and render the registry
+        run: python scripts/build.py
+      - name: Check rendering is stable
+        run: python scripts/build.py --check
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build.py
+      - name: Commit generated pages when changed
+        run: |
+          if ! git diff --quiet -- README.md CATALOG.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add README.md CATALOG.md
+            git commit -m 'refresh project catalog'
+            git push
+          fi
