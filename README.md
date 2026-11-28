@@ -51,7 +51,7 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 <a href="https://github.com/victorhuii/digit-sequence-cnn"><img src="https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png" alt="Digit Sequence CNN: Generated held-out prediction figure" width="440"></a>
 <p>CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.</p>
 <p><sub>Independent educational study · Generated held-out prediction figure</sub></p>
-<p><a href="https://digit-sequence-cnn.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://digit-sequence-cnn.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/victorhuii/cross-language-search">Cross-language Search</a></h3>

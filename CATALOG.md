@@ -73,13 +73,13 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Digit Sequence CNN — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/digit-sequence-cnn) · [Architecture](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md) · [View results demo](https://digit-sequence-cnn.pages.dev) · [Hosting](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/digit-sequence-cnn) · [Architecture](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md) · [Open app](https://digit-sequence-cnn.pages.dev) · [Hosting](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md)
 
 ![Digit Sequence CNN: Generated held-out prediction figure](https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png)
 
 *Generated held-out prediction figure.*
 
-**Demo:** Recorded results. Deployment verified by HTTP
+**Demo:** Interactive app. Working browser application; numerical and hosted asset checks passed
 
 **Evidence:** 97.44% active-digit and 92.60% exact-sequence accuracy on 2,000 synthetic held-out strips.
 
