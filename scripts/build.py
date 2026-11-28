@@ -8,7 +8,7 @@ import re
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-CATEGORIES = ('Quant systems', 'Quant research', 'Machine learning', 'Local tools')
+CATEGORIES = ('Data Science', 'Software Engineering', 'Quant')
 OWNER = 'victorhuii'
 REQUIRED = {'repo', 'title', 'category', 'summary', 'stack', 'ownership', 'evidence',
             'limitation', 'image', 'image_kind', 'architecture', 'decisions', 'portfolio',
@@ -89,7 +89,9 @@ def render(projects):
 
 Hi, I’m Victor. I build projects in data science, data analysis, software engineering, and full-stack development.
 
-**[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
+**[Data Science](CATALOG.md#data-science) · [Software Engineering](CATALOG.md#software-engineering) · [Quant](CATALOG.md#quant)**
+
+[All projects](CATALOG.md) · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
 ## Projects
 

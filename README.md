@@ -6,7 +6,9 @@
 
 Hi, I’m Victor. I build projects in data science, data analysis, software engineering, and full-stack development.
 
-**[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
+**[Data Science](CATALOG.md#data-science) · [Software Engineering](CATALOG.md#software-engineering) · [Quant](CATALOG.md#quant)**
+
+[All projects](CATALOG.md) · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
 ## Projects
 
@@ -63,7 +65,6 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 
 ## Project index
 
-- [Quant systems — 3 projects](CATALOG.md#quant-systems)
-- [Quant research — 6 projects](CATALOG.md#quant-research)
-- [Machine learning — 6 projects](CATALOG.md#machine-learning)
-- [Local tools — 3 projects](CATALOG.md#local-tools)
+- [Data Science — 7 projects](CATALOG.md#data-science)
+- [Software Engineering — 5 projects](CATALOG.md#software-engineering)
+- [Quant — 6 projects](CATALOG.md#quant)

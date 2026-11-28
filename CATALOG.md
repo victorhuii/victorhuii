@@ -5,146 +5,19 @@
 
 Browse by subject, use your browser’s Find to search names or technologies, or expand a project for its preview and evaluation limits. The registry can also feed a personal website without duplicating project descriptions.
 
-[Quant systems](#quant-systems) · [Quant research](#quant-research) · [Machine learning](#machine-learning) · [Local tools](#local-tools)
+[Data Science](#data-science) · [Software Engineering](#software-engineering) · [Quant](#quant)
 
-## Quant systems
-
-| Project | Focus | Stack | Ownership |
-| --- | --- | --- | --- |
-| [Exchange Matching Engine](https://github.com/victorhuii/exchange-matching-engine) | C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery. | C++20, Python, JavaScript | Original implementation |
-| [Market Data Replay](https://github.com/victorhuii/market-data-replay) | Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery. | C++20, Python | Original implementation |
-| [MarketLab](https://github.com/victorhuii/market-research-lab) | Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox. | Python, JavaScript | Original implementation |
-
-<details>
-<summary>Exchange Matching Engine — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/exchange-matching-engine) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://exchange-matching-engine.pages.dev) · [Hosting](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md)
-
-![Exchange Matching Engine: Generated matching demo figure](https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png)
-
-*Generated matching demo figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Independent reference and bounded mixed-session recovery campaign.
-
-**Limit:** Synthetic local exchange; measured throughput is not production venue latency.
-
-</details>
-
-<details>
-<summary>Market Data Replay — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/market-data-replay) · [Architecture](https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-data-replay.pages.dev) · [Hosting](https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md)
-
-![Market Data Replay: Generated benchmark figure](https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png)
-
-*Generated benchmark figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Independent book reference, sanitizer checks, and allocation-failure rollback evidence.
-
-**Limit:** No live feed, PCAP parser or retransmission requester; checksum is not authentication.
-
-</details>
-
-<details>
-<summary>MarketLab — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/market-research-lab) · [Architecture](https://github.com/victorhuii/market-research-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-research-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-research-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-research-lab.pages.dev) · [Hosting](https://github.com/victorhuii/market-research-lab/blob/main/docs/DEPLOYMENT.md)
-
-![MarketLab: Generated result figure](https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/assets/research-demo.png)
-
-*Generated result figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Causal research/execution separation with synthetic demonstration evidence.
-
-**Limit:** Synthetic demos and simulated fills are labeled; no real profitability claim.
-
-</details>
-
-
-## Quant research
+## Data Science
 
 | Project | Focus | Stack | Ownership |
 | --- | --- | --- | --- |
-| [Walk-Forward Lab](https://github.com/victorhuii/walk-forward-lab) | Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty. | Python, NumPy, SQLite | Original implementation |
-| [Portfolio Risk Engine](https://github.com/victorhuii/portfolio-risk-engine) | Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics. | Python, NumPy | Original implementation |
-| [Optimal Execution Lab](https://github.com/victorhuii/optimal-execution-lab) | Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation. | Python, NumPy | Original implementation |
-| [American Option Engine](https://github.com/victorhuii/american-option-engine) | European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence. | C++20, Python | Original implementation |
 | [Tech Stock Lab](https://github.com/victorhuii/tech-stock-lab) | Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk. | Python, pandas, NumPy | Independent educational study |
-| [Disclosure Radar](https://github.com/victorhuii/disclosure-radar) | Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups. | Python, SQLite, JavaScript | Original implementation |
-
-<details>
-<summary>Walk-Forward Lab — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/walk-forward-lab) · [Architecture](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://walk-forward-lab.pages.dev) · [Hosting](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md)
-
-![Walk-Forward Lab: Generated historical evaluation figure](https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png)
-
-*Generated historical evaluation figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Official-source historical study with an uncertain, cost-sensitive model advantage.
-
-**Limit:** Research baskets are not directly investable; the published study does not establish a reliable edge.
-
-</details>
-
-<details>
-<summary>Portfolio Risk Engine — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/portfolio-risk-engine) · [Architecture](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://portfolio-risk-engine-a7b.pages.dev) · [Hosting](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DEPLOYMENT.md)
-
-![Portfolio Risk Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/assets/risk-evidence.png)
-
-*Generated result figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Numerical references and historical coverage failures are reported together.
-
-**Limit:** Linear hypothetical exposures; no nonlinear instruments, funding, liquidity or formal ES backtest.
-
-</details>
-
-<details>
-<summary>Optimal Execution Lab — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/optimal-execution-lab) · [Architecture](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://optimal-execution-lab.pages.dev) · [Hosting](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DEPLOYMENT.md)
-
-![Optimal Execution Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/assets/execution-study.png)
-
-*Generated result figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Analytic, KKT and integer-grid references plus hypothetical simulation checks.
-
-**Limit:** Almgren-Chriss-inspired model variant with hypothetical coefficients and no broker execution.
-
-</details>
-
-<details>
-<summary>American Option Engine — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/american-option-engine) · [Architecture](https://github.com/victorhuii/american-option-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/american-option-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/american-option-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://american-option-engine.pages.dev) · [Hosting](https://github.com/victorhuii/american-option-engine/blob/main/docs/DEPLOYMENT.md)
-
-![American Option Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/assets/numerical-study.png)
-
-*Generated result figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Independent analytic/binomial references and repeated solver comparisons.
-
-**Limit:** Constant-volatility puts only; no calibrated market quotes, discrete dividends or live pricing service.
-
-</details>
+| [MarsTerrain](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation) | Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation. | PyTorch, ONNX, React, TypeScript | Original implementation |
+| [MissionGuard](https://github.com/victorhuii/Spacecraft-Anomaly-Project) | Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard. | Python, PyTorch, FastAPI, React | Original implementation |
+| [Digit Sequence CNN](https://github.com/victorhuii/digit-sequence-cnn) | CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation. | Python, PyTorch | Independent educational study |
+| [Boston Housing Lab](https://github.com/victorhuii/boston-housing-lab) | Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation. | Python, scikit-learn, pandas | Independent educational study |
+| [Cross-language Search](https://github.com/victorhuii/cross-language-search) | German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements. | Python, NumPy | Independent educational study |
+| [Disaster Message Lab](https://github.com/victorhuii/disaster-message-lab) | Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage. | Python, scikit-learn, SQLite | Independent educational study |
 
 <details>
 <summary>Tech Stock Lab — preview, evidence and tradeoffs</summary>
@@ -162,35 +35,6 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 **Limit:** Historical snapshot estimates, not stock recommendations or predictive trading results.
 
 </details>
-
-<details>
-<summary>Disclosure Radar — preview, evidence and tradeoffs</summary>
-
-[Code](https://github.com/victorhuii/disclosure-radar) · [Architecture](https://github.com/victorhuii/disclosure-radar/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disclosure-radar/blob/main/docs/PORTFOLIO.md) · [View results demo](https://disclosure-radar.pages.dev) · [Hosting](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DEPLOYMENT.md)
-
-![Disclosure Radar: Generated result figure](https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/assets/disclosure-timing.png)
-
-*Generated result figure.*
-
-**Demo:** Recorded results. Deployment verified by HTTP
-
-**Evidence:** Sourced partial excerpts; disclosure delays and missing dates remain visible.
-
-**Limit:** Delayed and partial public disclosures; no inferred real-time trades or verified personal profits.
-
-</details>
-
-
-## Machine learning
-
-| Project | Focus | Stack | Ownership |
-| --- | --- | --- | --- |
-| [MarsTerrain](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation) | Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation. | PyTorch, ONNX, React, TypeScript | Original implementation |
-| [MissionGuard](https://github.com/victorhuii/Spacecraft-Anomaly-Project) | Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard. | Python, PyTorch, FastAPI, React | Original implementation |
-| [Digit Sequence CNN](https://github.com/victorhuii/digit-sequence-cnn) | CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation. | Python, PyTorch | Independent educational study |
-| [Boston Housing Lab](https://github.com/victorhuii/boston-housing-lab) | Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation. | Python, scikit-learn, pandas | Independent educational study |
-| [Cross-language Search](https://github.com/victorhuii/cross-language-search) | German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements. | Python, NumPy | Independent educational study |
-| [Disaster Message Lab](https://github.com/victorhuii/disaster-message-lab) | Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage. | Python, scikit-learn, SQLite | Independent educational study |
 
 <details>
 <summary>MarsTerrain — preview, evidence and tradeoffs</summary>
@@ -295,13 +139,49 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 </details>
 
 
-## Local tools
+## Software Engineering
 
 | Project | Focus | Stack | Ownership |
 | --- | --- | --- | --- |
+| [Exchange Matching Engine](https://github.com/victorhuii/exchange-matching-engine) | C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery. | C++20, Python, JavaScript | Original implementation |
+| [Market Data Replay](https://github.com/victorhuii/market-data-replay) | Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery. | C++20, Python | Original implementation |
 | [Sentinel Workbench](https://github.com/victorhuii/sentinel-workbench) | A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner. | Python, SQLite, JavaScript | Attributed fork extension |
 | [Echo Canvas Lab](https://github.com/victorhuii/echo-canvas-lab) | A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls. | JavaScript, Web Audio, Web Workers | Independent educational recreation |
 | [CrossBeam Review](https://github.com/victorhuii/crossbeam-review) | Evidence-linked local correction review with source-page quotes, human gates, and draft response exports. | Python, SQLite, PDF, JavaScript | Attributed fork extension |
+
+<details>
+<summary>Exchange Matching Engine — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/exchange-matching-engine) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://exchange-matching-engine.pages.dev) · [Hosting](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md)
+
+![Exchange Matching Engine: Generated matching demo figure](https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png)
+
+*Generated matching demo figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Independent reference and bounded mixed-session recovery campaign.
+
+**Limit:** Synthetic local exchange; measured throughput is not production venue latency.
+
+</details>
+
+<details>
+<summary>Market Data Replay — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/market-data-replay) · [Architecture](https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-data-replay.pages.dev) · [Hosting](https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md)
+
+![Market Data Replay: Generated benchmark figure](https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png)
+
+*Generated benchmark figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Independent book reference, sanitizer checks, and allocation-failure rollback evidence.
+
+**Limit:** No live feed, PCAP parser or retransmission requester; checksum is not authentication.
+
+</details>
 
 <details>
 <summary>Sentinel Workbench — preview, evidence and tradeoffs</summary>
@@ -351,5 +231,119 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 **Evidence:** Contribution is the local review workflow; Mike Brown owns the original CrossBeam work.
 
 **Limit:** MIT fork extension of Mike Brown’s CrossBeam; examples are fictional and exports remain drafts.
+
+</details>
+
+
+## Quant
+
+| Project | Focus | Stack | Ownership |
+| --- | --- | --- | --- |
+| [Walk-Forward Lab](https://github.com/victorhuii/walk-forward-lab) | Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty. | Python, NumPy, SQLite | Original implementation |
+| [MarketLab](https://github.com/victorhuii/market-research-lab) | Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox. | Python, JavaScript | Original implementation |
+| [Portfolio Risk Engine](https://github.com/victorhuii/portfolio-risk-engine) | Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics. | Python, NumPy | Original implementation |
+| [Optimal Execution Lab](https://github.com/victorhuii/optimal-execution-lab) | Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation. | Python, NumPy | Original implementation |
+| [American Option Engine](https://github.com/victorhuii/american-option-engine) | European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence. | C++20, Python | Original implementation |
+| [Disclosure Radar](https://github.com/victorhuii/disclosure-radar) | Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups. | Python, SQLite, JavaScript | Original implementation |
+
+<details>
+<summary>Walk-Forward Lab — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/walk-forward-lab) · [Architecture](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://walk-forward-lab.pages.dev) · [Hosting](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md)
+
+![Walk-Forward Lab: Generated historical evaluation figure](https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png)
+
+*Generated historical evaluation figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Official-source historical study with an uncertain, cost-sensitive model advantage.
+
+**Limit:** Research baskets are not directly investable; the published study does not establish a reliable edge.
+
+</details>
+
+<details>
+<summary>MarketLab — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/market-research-lab) · [Architecture](https://github.com/victorhuii/market-research-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-research-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-research-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-research-lab.pages.dev) · [Hosting](https://github.com/victorhuii/market-research-lab/blob/main/docs/DEPLOYMENT.md)
+
+![MarketLab: Generated result figure](https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/assets/research-demo.png)
+
+*Generated result figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Causal research/execution separation with synthetic demonstration evidence.
+
+**Limit:** Synthetic demos and simulated fills are labeled; no real profitability claim.
+
+</details>
+
+<details>
+<summary>Portfolio Risk Engine — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/portfolio-risk-engine) · [Architecture](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://portfolio-risk-engine-a7b.pages.dev) · [Hosting](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DEPLOYMENT.md)
+
+![Portfolio Risk Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/assets/risk-evidence.png)
+
+*Generated result figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Numerical references and historical coverage failures are reported together.
+
+**Limit:** Linear hypothetical exposures; no nonlinear instruments, funding, liquidity or formal ES backtest.
+
+</details>
+
+<details>
+<summary>Optimal Execution Lab — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/optimal-execution-lab) · [Architecture](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://optimal-execution-lab.pages.dev) · [Hosting](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DEPLOYMENT.md)
+
+![Optimal Execution Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/assets/execution-study.png)
+
+*Generated result figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Analytic, KKT and integer-grid references plus hypothetical simulation checks.
+
+**Limit:** Almgren-Chriss-inspired model variant with hypothetical coefficients and no broker execution.
+
+</details>
+
+<details>
+<summary>American Option Engine — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/american-option-engine) · [Architecture](https://github.com/victorhuii/american-option-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/american-option-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/american-option-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://american-option-engine.pages.dev) · [Hosting](https://github.com/victorhuii/american-option-engine/blob/main/docs/DEPLOYMENT.md)
+
+![American Option Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/assets/numerical-study.png)
+
+*Generated result figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Independent analytic/binomial references and repeated solver comparisons.
+
+**Limit:** Constant-volatility puts only; no calibrated market quotes, discrete dividends or live pricing service.
+
+</details>
+
+<details>
+<summary>Disclosure Radar — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/disclosure-radar) · [Architecture](https://github.com/victorhuii/disclosure-radar/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disclosure-radar/blob/main/docs/PORTFOLIO.md) · [View results demo](https://disclosure-radar.pages.dev) · [Hosting](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DEPLOYMENT.md)
+
+![Disclosure Radar: Generated result figure](https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/assets/disclosure-timing.png)
+
+*Generated result figure.*
+
+**Demo:** Recorded results. Deployment verified by HTTP
+
+**Evidence:** Sourced partial excerpts; disclosure delays and missing dates remain visible.
+
+**Limit:** Delayed and partial public disclosures; no inferred real-time trades or verified personal profits.
 
 </details>

@@ -2,7 +2,7 @@
   {
     "repo": "exchange-matching-engine",
     "title": "Exchange Matching Engine",
-    "category": "Quant systems",
+    "category": "Software Engineering",
     "summary": "C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.",
     "ownership": "Original implementation",
     "evidence": "Independent reference and bounded mixed-session recovery campaign.",
@@ -26,7 +26,7 @@
   {
     "repo": "market-data-replay",
     "title": "Market Data Replay",
-    "category": "Quant systems",
+    "category": "Software Engineering",
     "summary": "Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.",
     "ownership": "Original implementation",
     "evidence": "Independent book reference, sanitizer checks, and allocation-failure rollback evidence.",
@@ -49,7 +49,7 @@
   {
     "repo": "walk-forward-lab",
     "title": "Walk-Forward Lab",
-    "category": "Quant research",
+    "category": "Quant",
     "summary": "Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.",
     "ownership": "Original implementation",
     "evidence": "Official-source historical study with an uncertain, cost-sensitive model advantage.",
@@ -73,7 +73,7 @@
   {
     "repo": "market-research-lab",
     "title": "MarketLab",
-    "category": "Quant systems",
+    "category": "Quant",
     "summary": "Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox.",
     "ownership": "Original implementation",
     "evidence": "Causal research/execution separation with synthetic demonstration evidence.",
@@ -95,7 +95,7 @@
   {
     "repo": "portfolio-risk-engine",
     "title": "Portfolio Risk Engine",
-    "category": "Quant research",
+    "category": "Quant",
     "summary": "Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics.",
     "ownership": "Original implementation",
     "evidence": "Numerical references and historical coverage failures are reported together.",
@@ -117,7 +117,7 @@
   {
     "repo": "optimal-execution-lab",
     "title": "Optimal Execution Lab",
-    "category": "Quant research",
+    "category": "Quant",
     "summary": "Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation.",
     "ownership": "Original implementation",
     "evidence": "Analytic, KKT and integer-grid references plus hypothetical simulation checks.",
@@ -139,7 +139,7 @@
   {
     "repo": "american-option-engine",
     "title": "American Option Engine",
-    "category": "Quant research",
+    "category": "Quant",
     "summary": "European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence.",
     "ownership": "Original implementation",
     "evidence": "Independent analytic/binomial references and repeated solver comparisons.",
@@ -161,7 +161,7 @@
   {
     "repo": "tech-stock-lab",
     "title": "Tech Stock Lab",
-    "category": "Quant research",
+    "category": "Data Science",
     "summary": "Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk.",
     "ownership": "Independent educational study",
     "evidence": "Four fixed snapshot series with source hashes and no missing-data fill.",
@@ -184,7 +184,7 @@
   {
     "repo": "disclosure-radar",
     "title": "Disclosure Radar",
-    "category": "Quant research",
+    "category": "Quant",
     "summary": "Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups.",
     "ownership": "Original implementation",
     "evidence": "Sourced partial excerpts; disclosure delays and missing dates remain visible.",
@@ -207,7 +207,7 @@
   {
     "repo": "Mars-Rover-Terrain-Segmentation",
     "title": "MarsTerrain",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.",
     "ownership": "Original implementation",
     "evidence": "Documented identity audit, expert-label evaluation and ONNX/browser parity.",
@@ -233,7 +233,7 @@
   {
     "repo": "Spacecraft-Anomaly-Project",
     "title": "MissionGuard",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard.",
     "ownership": "Original implementation",
     "evidence": "Existing telemetry study and model-comparison documentation; no new evaluation in this profile update.",
@@ -257,7 +257,7 @@
   {
     "repo": "digit-sequence-cnn",
     "title": "Digit Sequence CNN",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.",
     "ownership": "Independent educational study",
     "evidence": "97.44% active-digit and 92.60% exact-sequence accuracy on 2,000 synthetic held-out strips.",
@@ -280,7 +280,7 @@
   {
     "repo": "boston-housing-lab",
     "title": "Boston Housing Lab",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation.",
     "ownership": "Independent educational study",
     "evidence": "Single declared holdout and documented historical-data/proxy limitations.",
@@ -303,7 +303,7 @@
   {
     "repo": "cross-language-search",
     "title": "Cross-language Search",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.",
     "ownership": "Independent educational study",
     "evidence": "100 held-out queries; translation-expansion relevance and latency tradeoffs.",
@@ -326,7 +326,7 @@
   {
     "repo": "disaster-message-lab",
     "title": "Disaster Message Lab",
-    "category": "Machine learning",
+    "category": "Data Science",
     "summary": "Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage.",
     "ownership": "Independent educational study",
     "evidence": "35 supported labels; held-out micro F1 0.6691 and macro F1 0.4690.",
@@ -349,7 +349,7 @@
   {
     "repo": "sentinel-workbench",
     "title": "Sentinel Workbench",
-    "category": "Local tools",
+    "category": "Software Engineering",
     "summary": "A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner.",
     "ownership": "Attributed fork extension",
     "evidence": "Contribution is the local workbench; original scanner ownership remains upstream.",
@@ -372,7 +372,7 @@
   {
     "repo": "echo-canvas-lab",
     "title": "Echo Canvas Lab",
-    "category": "Local tools",
+    "category": "Software Engineering",
     "summary": "A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls.",
     "ownership": "Independent educational recreation",
     "evidence": "Original code inspired by Kevin Yang; geometry and audio lifecycle checks.",
@@ -395,7 +395,7 @@
   {
     "repo": "crossbeam-review",
     "title": "CrossBeam Review",
-    "category": "Local tools",
+    "category": "Software Engineering",
     "summary": "Evidence-linked local correction review with source-page quotes, human gates, and draft response exports.",
     "ownership": "Attributed fork extension",
     "evidence": "Contribution is the local review workflow; Mike Brown owns the original CrossBeam work.",

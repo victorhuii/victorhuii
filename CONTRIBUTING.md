@@ -17,7 +17,7 @@ New images and documentation must already be committed in the linked project rep
 | --- | --- |
 | `repo` | Repository name under `victorhuii`; no URL |
 | `title`, `summary` | Short display name and concrete implementation description |
-| `category` | `Quant systems`, `Quant research`, `Machine learning`, or `Local tools` |
+| `category` | `Data Science`, `Software Engineering`, or `Quant` |
 | `stack` | Array of the main implementation technologies |
 | `ownership` | Original implementation, independent educational study/recreation, or attributed fork extension |
 | `evidence` | What was actually measured or checked; name the population and units where relevant |
