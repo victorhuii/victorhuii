@@ -4,11 +4,13 @@
   <img alt="Victor Hui — data science, data analysis, software engineering, and full-stack development" src="assets/header-light.svg" width="100%">
 </picture>
 
-I build data science, data analysis, software engineering, and full-stack development projects, with reproducible local runs and explicit evaluation limits.
+## Hi, I’m Victor
+
+I build projects in data science, data analysis, software engineering, and full-stack development.
 
 **[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
-## Selected work
+## Projects
 
 <table>
 <tr>
@@ -67,5 +69,3 @@ I build data science, data analysis, software engineering, and full-stack develo
 - [Quant research — 6 projects](CATALOG.md#quant-research)
 - [Machine learning — 6 projects](CATALOG.md#machine-learning)
 - [Local tools — 3 projects](CATALOG.md#local-tools)
-
-Each project links its implementation, architecture, design tradeoffs and recorded evidence. Educational studies and fork extensions are labeled. Figures show existing results; they are not all application screenshots.
