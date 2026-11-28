@@ -22,13 +22,13 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Tech Stock Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/tech-stock-lab) · [Architecture](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://tech-stock-lab.pages.dev) · [Hosting](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/tech-stock-lab) · [Architecture](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://tech-stock-lab.pages.dev) · [Hosting](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Tech Stock Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/assets/evaluation.png)
 
 *Generated result figure.*
 
-**Demo:** Recorded results. Deployment verified by HTTP
+**Demo:** Interactive app. Working browser application; numerical and hosted asset checks passed
 
 **Evidence:** Four fixed snapshot series with source hashes and no missing-data fill.
 
