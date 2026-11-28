@@ -87,9 +87,7 @@ def render(projects):
   <img alt="Victor Hui — data science, data analysis, software engineering, and full-stack development" src="assets/header-light.svg" width="100%">
 </picture>
 
-## Hi, I’m Victor
-
-I build projects in data science, data analysis, software engineering, and full-stack development.
+Hi, I’m Victor. I build projects in data science, data analysis, software engineering, and full-stack development.
 
 **[All projects](CATALOG.md)** · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
