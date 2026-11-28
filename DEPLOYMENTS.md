@@ -6,7 +6,7 @@
 
 Two existing Pages frontends responded HTTP 200: [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev/) and [MissionGuard](https://spacecraft-anomaly-project.pages.dev/). MissionGuard’s Render `/health`, `/channels` and `/models` endpoints responded successfully; its data responses allow the exact Pages origin through CORS. A health check does not establish uninterrupted service or browser/device correctness.
 
-The other 16 repositories now have published and HTTP-verified Cloudflare Pages demos. **Echo Canvas packages the interactive browser app. The other 15 package recorded evidence**, with clear labels and no broken buttons that pretend to run a missing backend. They do not replace the original local applications. All 18 verified demo URLs are in the project registry and catalog.
+4 projects now have working interactive applications: [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev), [MissionGuard](https://spacecraft-anomaly-project.pages.dev), [Boston Housing Lab](https://boston-housing-lab.pages.dev), [Echo Canvas Lab](https://echo-canvas-lab.pages.dev). The remaining 14 sites still present recorded evidence and are labeled accordingly. The recorded-only pages are being replaced with working applications; their existing full local implementations remain available until those ports are completed.
 
 ## Pages alone
 
@@ -30,7 +30,7 @@ The other 16 repositories now have published and HTTP-verified Cloudflare Pages 
 | MarsTerrain | [Live demo](https://mars-rover-terrain-segmentation.pages.dev/) | None: ONNX Runtime Web executes the frozen model in the browser | [Guide](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md) |
 | MissionGuard | [Live demo](https://spacecraft-anomaly-project.pages.dev) | Existing FastAPI demo API; PyTorch only for full local research/inference | [Guide](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DEPLOYMENT.md) |
 | Digit Sequence CNN | [Recorded demo](https://digit-sequence-cnn.pages.dev) | Python/PyTorch inference service for new strips; browser ONNX would be a separate port | [Guide](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md) |
-| Boston Housing Lab | [Recorded demo](https://boston-housing-lab.pages.dev) | Python/scikit-learn service for custom historical predictions | [Guide](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md) |
+| Boston Housing Lab | [Interactive app](https://boston-housing-lab.pages.dev) | None: the frozen forest evaluates new inputs in the browser | [Guide](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md) |
 | Cross-language Search | [Recorded demo](https://cross-language-search.pages.dev) | Python search service for new queries | [Guide](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md) |
 | Disaster Message Lab | [Recorded demo](https://disaster-message-lab.pages.dev) | Python/scikit-learn inference service for new messages | [Guide](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md) |
 | Sentinel Workbench | [Recorded demo](https://sentinel-workbench-3ey.pages.dev) | Python scanner/workbench service for live scans and private notes | [Guide](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DEPLOYMENT.md) |
@@ -39,7 +39,7 @@ The other 16 repositories now have published and HTTP-verified Cloudflare Pages 
 
 ## Production readiness boundary
 
-The generated static bundles contain public project evidence or browser-local app code. They have explicit output directories, checked relative asset links, a real 404 page, security headers, file-size checks and lightweight build CI. They do not contain credentials, raw training data, serialized models, databases or private uploads. Build steps do not train models or call paid services.
+The generated static bundles contain public project evidence or browser-local app code. They have explicit output directories, checked relative asset links, a real 404 page, security headers, file-size checks and lightweight build CI. They do not contain credentials, raw training data, executable Python pickles, databases or private uploads. Build steps do not train models or call paid services.
 
 The original Python HTTP servers are designed for loopback/local use. They are **not marked ready for public service deployment**. Moving them to `0.0.0.0` does not add tenant isolation, authentication, process management, persistent storage, resource limits or backups. The per-project guides list the specific work required for full Internet-facing functionality. Native C++ jobs need suitable worker/container hosting; static Pages does not run those binaries. A Workers port requires separate implementation and validation.
 

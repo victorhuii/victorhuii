@@ -90,13 +90,13 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Boston Housing Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/boston-housing-lab) · [Architecture](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://boston-housing-lab.pages.dev) · [Hosting](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/boston-housing-lab) · [Architecture](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://boston-housing-lab.pages.dev) · [Hosting](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Boston Housing Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/assets/evaluation.png)
 
 *Generated result figure.*
 
-**Demo:** Recorded results. Deployment verified by HTTP
+**Demo:** Interactive app. Working browser application; numerical and hosted asset checks passed
 
 **Evidence:** Single declared holdout and documented historical-data/proxy limitations.
 
