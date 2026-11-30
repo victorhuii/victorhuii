@@ -415,5 +415,71 @@
     "demo_kind": "Recorded results",
     "demo_status": "Deployment verified by HTTP",
     "live_demo": "https://crossbeam-review.pages.dev"
+  },
+  {
+    "repo": "tcp-http-server",
+    "title": "Raw TCP HTTP Server",
+    "category": "Software Engineering",
+    "summary": "Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing.",
+    "stack": [
+      "C11",
+      "POSIX",
+      "pthreads"
+    ],
+    "ownership": "Original implementation",
+    "evidence": "Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients.",
+    "limitation": "HTTP/1.1 subset, no TLS or chunked request decoding; bounded 1 KiB compressor match window.",
+    "image": "docs/assets/demo.png",
+    "image_kind": "Generated figure from captured native run",
+    "architecture": "docs/ARCHITECTURE.md",
+    "decisions": "docs/DECISIONS.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Native tool",
+    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
+  },
+  {
+    "repo": "resp-cache",
+    "title": "RESP Cache",
+    "category": "Software Engineering",
+    "summary": "Toy Redis-style string cache with incremental RESP2, a non-blocking poll loop, pipelining and monotonic key expirations.",
+    "stack": [
+      "C11",
+      "POSIX",
+      "poll"
+    ],
+    "ownership": "Original implementation",
+    "evidence": "Five real-socket tests cover binary values, fragmented frames, half-close, expirations and 80 concurrent clients.",
+    "limitation": "Bounded in-memory RESP2 command subset; no persistence, replication, authentication or full Redis compatibility.",
+    "image": "docs/assets/demo.png",
+    "image_kind": "Generated figure from captured native run",
+    "architecture": "docs/ARCHITECTURE.md",
+    "decisions": "docs/DECISIONS.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Native tool",
+    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
+  },
+  {
+    "repo": "unix-shell",
+    "title": "Mini Unix Shell",
+    "category": "Software Engineering",
+    "summary": "Quote-aware Unix shell with fork/exec pipelines, ordered file-descriptor redirection and parent-state builtins.",
+    "stack": [
+      "C11",
+      "POSIX",
+      "Unix"
+    ],
+    "ownership": "Original implementation",
+    "evidence": "Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses.",
+    "limitation": "Small grammar; no expansions, background jobs, job control or full POSIX-shell conformance.",
+    "image": "docs/assets/demo.png",
+    "image_kind": "Generated figure from captured native run",
+    "architecture": "docs/ARCHITECTURE.md",
+    "decisions": "docs/DECISIONS.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "deployment": "docs/DEPLOYMENT.md",
+    "demo_kind": "Native tool",
+    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
   }
 ]

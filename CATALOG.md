@@ -148,6 +148,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 | [Sentinel Workbench](https://github.com/victorhuii/sentinel-workbench) | A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner. | Python, SQLite, JavaScript | Attributed fork extension |
 | [Echo Canvas Lab](https://github.com/victorhuii/echo-canvas-lab) | A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls. | JavaScript, Web Audio, Web Workers | Independent educational recreation |
 | [CrossBeam Review](https://github.com/victorhuii/crossbeam-review) | Evidence-linked local correction review with source-page quotes, human gates, and draft response exports. | Python, SQLite, PDF, JavaScript | Attributed fork extension |
+| [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server) | Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing. | C11, POSIX, pthreads | Original implementation |
+| [RESP Cache](https://github.com/victorhuii/resp-cache) | Toy Redis-style string cache with incremental RESP2, a non-blocking poll loop, pipelining and monotonic key expirations. | C11, POSIX, poll | Original implementation |
+| [Mini Unix Shell](https://github.com/victorhuii/unix-shell) | Quote-aware Unix shell with fork/exec pipelines, ordered file-descriptor redirection and parent-state builtins. | C11, POSIX, Unix | Original implementation |
 
 <details>
 <summary>Exchange Matching Engine — preview, evidence and tradeoffs</summary>
@@ -231,6 +234,57 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 **Evidence:** Contribution is the local review workflow; Mike Brown owns the original CrossBeam work.
 
 **Limit:** MIT fork extension of Mike Brown’s CrossBeam; examples are fictional and exports remain drafts.
+
+</details>
+
+<details>
+<summary>Raw TCP HTTP Server — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/tcp-http-server) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DEPLOYMENT.md)
+
+![Raw TCP HTTP Server: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/assets/demo.png)
+
+*Generated figure from captured native run.*
+
+**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+
+**Evidence:** Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients.
+
+**Limit:** HTTP/1.1 subset, no TLS or chunked request decoding; bounded 1 KiB compressor match window.
+
+</details>
+
+<details>
+<summary>RESP Cache — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/resp-cache) · [Architecture](https://github.com/victorhuii/resp-cache/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/resp-cache/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/resp-cache/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/resp-cache/blob/main/docs/DEPLOYMENT.md)
+
+![RESP Cache: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/assets/demo.png)
+
+*Generated figure from captured native run.*
+
+**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+
+**Evidence:** Five real-socket tests cover binary values, fragmented frames, half-close, expirations and 80 concurrent clients.
+
+**Limit:** Bounded in-memory RESP2 command subset; no persistence, replication, authentication or full Redis compatibility.
+
+</details>
+
+<details>
+<summary>Mini Unix Shell — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/unix-shell) · [Architecture](https://github.com/victorhuii/unix-shell/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/unix-shell/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/unix-shell/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/unix-shell/blob/main/docs/DEPLOYMENT.md)
+
+![Mini Unix Shell: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/assets/demo.png)
+
+*Generated figure from captured native run.*
+
+**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+
+**Evidence:** Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses.
+
+**Limit:** Small grammar; no expansions, background jobs, job control or full POSIX-shell conformance.
 
 </details>
 

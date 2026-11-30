@@ -57,3 +57,11 @@ For Git-connected Pages, future pushes trigger builds. For direct uploads, publi
 Browser visual QA and actual-device listening were unavailable during this audit. A static build or healthy API cannot establish those checks. Cloudflare publishing access was available and the 16 new direct-upload deployments completed. Future direct-upload updates still require an authenticated local session.
 
 Sources: [Pages static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).
+
+## Native infrastructure tools
+
+These three projects are native executables, not recorded-only substitutes for browser apps. Their defining features require operating-system TCP listeners, threads or fork/exec. Cloudflare Pages cannot provide those APIs. Each repository includes setup, captured real runs, architecture and integration checks; no arbitrary-command web endpoint or paid server was deployed.
+
+- [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server): local pthread TCP service with custom gzip.
+- [RESP Cache](https://github.com/victorhuii/resp-cache): local non-blocking TCP cache.
+- [Mini Unix Shell](https://github.com/victorhuii/unix-shell): local interactive/script shell.

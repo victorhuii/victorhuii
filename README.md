@@ -66,5 +66,5 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 ## Project index
 
 - [Data Science — 7 projects](CATALOG.md#data-science)
-- [Software Engineering — 5 projects](CATALOG.md#software-engineering)
+- [Software Engineering — 8 projects](CATALOG.md#software-engineering)
 - [Quant — 6 projects](CATALOG.md#quant)

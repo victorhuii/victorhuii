@@ -27,7 +27,7 @@ New images and documentation must already be committed in the linked project rep
 | `architecture`, `decisions`, `portfolio` | Existing Markdown paths in the project repository |
 | `featured` | Optional unique rank from 1 through 6; omit for catalog-only projects |
 | `deployment` | Deployment guide path in the project repository |
-| `demo_kind`, `demo_status` | Interactive app or recorded results; precise live/prepared status |
+| `demo_kind`, `demo_status` | Interactive app, recorded results, or native tool; precise live/prepared status |
 | `live_demo` | Optional HTTPS URL; omit unless there is a deployed demo |
 
 Do not add credentials, private data, unverified achievements, unsupported model claims, or copied assets without the required permission. Keep upstream authorship and dataset attribution in each project’s README. A displayed demo link is not a guarantee that a free backend is awake.

@@ -31,7 +31,7 @@ class CatalogTests(unittest.TestCase):
         for project in self.projects:
             self.assertIn(catalog.file_url(project,'deployment'),output['CATALOG.md'])
             self.assertIn(project['demo_status'],output['CATALOG.md'])
-            self.assertIn(project['demo_kind'],('Interactive app','Recorded results'))
+            self.assertIn(project['demo_kind'],('Interactive app','Recorded results','Native tool'))
             if 'live_demo' in project:
                 self.assertIn(project['live_demo'],output['CATALOG.md'])
         broken=copy.deepcopy(self.projects)
