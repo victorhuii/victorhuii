@@ -319,8 +319,8 @@
     "image_kind": "Generated retrieval evaluation figure",
     "featured": 6,
     "deployment": "docs/DEPLOYMENT.md",
-    "demo_kind": "Recorded results",
-    "demo_status": "Deployment verified by HTTP",
+    "demo_kind": "Interactive app",
+    "demo_status": "Working browser application; numerical and hosted asset checks passed",
     "live_demo": "https://cross-language-search.pages.dev"
   },
   {

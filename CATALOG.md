@@ -107,13 +107,13 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Cross-language Search — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/cross-language-search) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md) · [View results demo](https://cross-language-search.pages.dev) · [Hosting](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/cross-language-search) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md) · [Open app](https://cross-language-search.pages.dev) · [Hosting](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md)
 
 ![Cross-language Search: Generated retrieval evaluation figure](https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png)
 
 *Generated retrieval evaluation figure.*
 
-**Demo:** Recorded results. Deployment verified by HTTP
+**Demo:** Interactive app. Working browser application; numerical and hosted asset checks passed
 
 **Evidence:** 100 held-out queries; translation-expansion relevance and latency tradeoffs.
 

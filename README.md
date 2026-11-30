@@ -58,7 +58,7 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 <a href="https://github.com/victorhuii/cross-language-search"><img src="https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png" alt="Cross-language Search: Generated retrieval evaluation figure" width="440"></a>
 <p>German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.</p>
 <p><sub>Independent educational study · Generated retrieval evaluation figure</sub></p>
-<p><a href="https://cross-language-search.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
+<p><a href="https://cross-language-search.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
 </td>
 </tr>
 </table>

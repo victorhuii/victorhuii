@@ -6,7 +6,7 @@
 
 Two existing Pages frontends responded HTTP 200: [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev/) and [MissionGuard](https://spacecraft-anomaly-project.pages.dev/). MissionGuard’s Render `/health`, `/channels` and `/models` endpoints responded successfully; its data responses allow the exact Pages origin through CORS. A health check does not establish uninterrupted service or browser/device correctness.
 
-7 projects now have working interactive applications: [Tech Stock Lab](https://tech-stock-lab.pages.dev), [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev), [MissionGuard](https://spacecraft-anomaly-project.pages.dev), [Digit Sequence CNN](https://digit-sequence-cnn.pages.dev), [Boston Housing Lab](https://boston-housing-lab.pages.dev), [Disaster Message Lab](https://disaster-message-lab.pages.dev), [Echo Canvas Lab](https://echo-canvas-lab.pages.dev). The remaining 11 sites still present recorded evidence and are labeled accordingly. The recorded-only pages are being replaced with working applications; their existing full local implementations remain available until those ports are completed.
+8 projects now have working interactive applications: [Tech Stock Lab](https://tech-stock-lab.pages.dev), [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev), [MissionGuard](https://spacecraft-anomaly-project.pages.dev), [Digit Sequence CNN](https://digit-sequence-cnn.pages.dev), [Boston Housing Lab](https://boston-housing-lab.pages.dev), [Cross-language Search](https://cross-language-search.pages.dev), [Disaster Message Lab](https://disaster-message-lab.pages.dev), [Echo Canvas Lab](https://echo-canvas-lab.pages.dev). The remaining 10 sites still present recorded evidence and are labeled accordingly. The recorded-only pages are being replaced with working applications; their existing full local implementations remain available until those ports are completed.
 
 ## Pages alone
 
@@ -31,7 +31,7 @@ Two existing Pages frontends responded HTTP 200: [MarsTerrain](https://mars-rove
 | MissionGuard | [Live demo](https://spacecraft-anomaly-project.pages.dev) | Existing FastAPI demo API; PyTorch only for full local research/inference | [Guide](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DEPLOYMENT.md) |
 | Digit Sequence CNN | [Interactive app](https://digit-sequence-cnn.pages.dev) | None: the complete frozen CNN evaluates example and uploaded strips in a browser worker | [Guide](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md) |
 | Boston Housing Lab | [Interactive app](https://boston-housing-lab.pages.dev) | None: the frozen forest evaluates new inputs in the browser | [Guide](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md) |
-| Cross-language Search | [Recorded demo](https://cross-language-search.pages.dev) | Python search service for new queries | [Guide](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md) |
+| Cross-language Search | [Interactive app](https://cross-language-search.pages.dev) | None: full-collection BM25 and learned translation expansion execute in a browser worker | [Guide](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md) |
 | Disaster Message Lab | [Interactive app](https://disaster-message-lab.pages.dev) | None: the frozen TF-IDF and 35 logistic models classify new messages in a browser worker | [Guide](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md) |
 | Sentinel Workbench | [Recorded demo](https://sentinel-workbench-3ey.pages.dev) | Python scanner/workbench service for live scans and private notes | [Guide](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DEPLOYMENT.md) |
 | Echo Canvas Lab | [Interactive app](https://echo-canvas-lab.pages.dev) | None: geometry worker and Web Audio run in the browser | [Guide](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DEPLOYMENT.md) |
@@ -43,7 +43,7 @@ The generated static bundles contain public project evidence or browser-local ap
 
 The original Python HTTP servers are designed for loopback/local use. They are **not marked ready for public service deployment**. Moving them to `0.0.0.0` does not add tenant isolation, authentication, process management, persistent storage, resource limits or backups. The per-project guides list the specific work required for full Internet-facing functionality. Native C++ jobs need suitable worker/container hosting; static Pages does not run those binaries. A Workers port requires separate implementation and validation.
 
-Cross-language Search currently retains its recorded-only package while a browser index port is prepared. Disaster Message Lab now serves numeric fitted parameters with dataset-author attribution; raw messages, SQLite and the executable pickle remain local.
+Cross-language Search now serves attributed historical Wikipedia excerpts and derived index segments for browser retrieval; raw parallel text, relevance judgments and the executable pickle remain local. Disaster Message Lab now serves numeric fitted parameters with dataset-author attribution; raw messages, SQLite and the executable pickle remain local.
 
 ## Update the published demos
 
