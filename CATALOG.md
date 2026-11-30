@@ -124,13 +124,13 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Disaster Message Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/disaster-message-lab) · [Architecture](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://disaster-message-lab.pages.dev) · [Hosting](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/disaster-message-lab) · [Architecture](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://disaster-message-lab.pages.dev) · [Hosting](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Disaster Message Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/assets/evaluation.png)
 
 *Generated result figure.*
 
-**Demo:** Recorded results. Deployment verified by HTTP
+**Demo:** Interactive app. Working browser application; numerical and hosted asset checks passed
 
 **Evidence:** 35 supported labels; held-out micro F1 0.6691 and macro F1 0.4690.
 
