@@ -1,0 +1,1131 @@
+{
+  "checked_at_utc": "2026-11-30T14:44:25.866482+00:00",
+  "scope": "Public URLs and repository metadata; UI verification only for the three new C/WebAssembly labs. HTTP success is not full application verification.",
+  "projects": [
+    {
+      "repo": "exchange-matching-engine",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://exchange-matching-engine.pages.dev",
+          "bytes": 2908,
+          "sha256": "c8fe878092ad299d964597b01fba6f8f8d106044c4b135f4ccfedb47b391c0d1",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png",
+          "bytes": 95098,
+          "sha256": "a95a8e9233118f395a8f5f36500af6348388846b9e3751bf8bdb1aa5b3f4944c",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/ARCHITECTURE.md",
+          "bytes": 6915,
+          "sha256": "19cc9711b98c4bbc18e9aaa026d1e44d1e26f25fca6f8639dd9855903aa8aed5",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/DECISIONS.md",
+          "bytes": 1186,
+          "sha256": "58824bc69dd5fc65d379aa71075d48a2f43a4534ef05ae7b7eaa6e92d05a5a6f",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/PORTFOLIO.md",
+          "bytes": 12651,
+          "sha256": "7766f7985aa2ff4e3a591d8b0b922a81cacec880f4ea8a816cab33478d803ced",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.",
+      "homepage": "https://exchange-matching-engine.pages.dev"
+    },
+    {
+      "repo": "market-data-replay",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://market-data-replay.pages.dev",
+          "bytes": 2900,
+          "sha256": "674cf65b86f715b249f8920ee51a114b008f378bca6bb3f6fb036aed8958ed25",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png",
+          "bytes": 69027,
+          "sha256": "c2f6d04329cd4e3e6fa3c29462d4f58ef359ad51ae482fb1b284287eaec49cc6",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/ARCHITECTURE.md",
+          "bytes": 1024,
+          "sha256": "da01d95804083672d569b5e9c7e0f318163199cd6260a39ebe661dfc3953a4b4",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/DECISIONS.md",
+          "bytes": 1206,
+          "sha256": "293c445cb864dcc88d977319a6b8da374f33e1d1765ae32173199e1559e8eb72",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/PORTFOLIO.md",
+          "bytes": 4221,
+          "sha256": "237894d3cf45c2dd2f4e9459b5427743deffb94eb60faa268f9b8f945fc30657",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.",
+      "homepage": "https://market-data-replay.pages.dev"
+    },
+    {
+      "repo": "walk-forward-lab",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://walk-forward-lab.pages.dev",
+          "bytes": 2981,
+          "sha256": "c68c9d55d3012d9e25f674770523b8290ca8d83db8985411d1edd45e58090fee",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png",
+          "bytes": 169078,
+          "sha256": "590a845907741f79060a0ac87f70434573370ec6cde00742108ec82988a3aa33",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 1191,
+          "sha256": "b1f63ef8f05bdf06d33bdd2c28d2cd0e806dbe4f7f5cd4349e9c8ecca1e1051a",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/DECISIONS.md",
+          "bytes": 1291,
+          "sha256": "d1a466a2b03e2f17517ecda7f964270f90325befbe49ba70ed4c7911ad76b266",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/PORTFOLIO.md",
+          "bytes": 4101,
+          "sha256": "408337b6157379b15381e0c3d3ff07028eb5cf16ae737c3f48b38604e703d785",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.",
+      "homepage": "https://walk-forward-lab.pages.dev"
+    },
+    {
+      "repo": "market-research-lab",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://market-research-lab.pages.dev",
+          "bytes": 2793,
+          "sha256": "7da37b21ea3865b151e759e766208dc57528d220875f896c86a824797190d27d",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/assets/research-demo.png",
+          "bytes": 182395,
+          "sha256": "c2645d983c9e8124a6c760d9fc0b7af52901fe1c550a67984680b24755f0dc39",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 6201,
+          "sha256": "b27e072b163b8f9315923ba83b2d1bf9027bd3f9ff9e185f0feb1d2ebda7f2cb",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/DECISIONS.md",
+          "bytes": 1165,
+          "sha256": "59ab1484b9544d711c88c750c9c96b0734e619db72dbd8c552fb22065680fd6e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/PORTFOLIO.md",
+          "bytes": 13764,
+          "sha256": "6b11600bf09b3ab348f10976128fef072d9e79e9fc4c8926b6a7c790b126fe27",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox.",
+      "homepage": "https://market-research-lab.pages.dev"
+    },
+    {
+      "repo": "portfolio-risk-engine",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://portfolio-risk-engine-a7b.pages.dev",
+          "bytes": 2905,
+          "sha256": "4f1b4f88618f705e4048ca66e54c1d908f979f9fa7699ecd138991060d98f402",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/assets/risk-evidence.png",
+          "bytes": 86921,
+          "sha256": "0b58452e817e82dbec9d1a7cadb48e144752c25de968054eadb2ca551d967bcb",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/ARCHITECTURE.md",
+          "bytes": 984,
+          "sha256": "1acfad6d8d8241e5a45879b8d1e785be221c3d1088bd8f20a476cb072bf6a996",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/DECISIONS.md",
+          "bytes": 1225,
+          "sha256": "08a6856387b96941e332e402ec24793ea9af82cef7d08d842f95a6f3b21f4d3e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/PORTFOLIO.md",
+          "bytes": 4245,
+          "sha256": "433812e82089ac0c5a4c8f9770ece025be13c81412a19bdd4b8cbe9a1dbdb40f",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics.",
+      "homepage": "https://portfolio-risk-engine-a7b.pages.dev"
+    },
+    {
+      "repo": "optimal-execution-lab",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://optimal-execution-lab.pages.dev",
+          "bytes": 2916,
+          "sha256": "6306ea7d33732bec15fd51146ce22710b4ea68b19db9af3eb3cbd66f7ea43707",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/assets/execution-study.png",
+          "bytes": 132922,
+          "sha256": "e0927e7fb952aae26496ab60080edc347f5871f81e07a796bf623fedc0914fc0",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 1067,
+          "sha256": "11e41f2d0116ba68f46c113ef16c1f7bb9638ce59d9fbec2675db40c90519532",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/DECISIONS.md",
+          "bytes": 1246,
+          "sha256": "785c6ebc26200bd7160463de8cbac81dbb1a26854c44faadb3f42432e840a7ea",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/PORTFOLIO.md",
+          "bytes": 4624,
+          "sha256": "7a2ad6c6b9c649ebede3941065be814ae582fe82fbcc571f9dd16ba3bfb4c4ce",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation.",
+      "homepage": "https://optimal-execution-lab.pages.dev"
+    },
+    {
+      "repo": "american-option-engine",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://american-option-engine.pages.dev",
+          "bytes": 2886,
+          "sha256": "df7cb1b6538149b75b55957eeb3043a40c77379e586842e17056f6d32f30bb15",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/assets/numerical-study.png",
+          "bytes": 133352,
+          "sha256": "56b8f4aacb4c81ac4d5edca9b1719f35032bb24752f1750edb77aec800e7a9d6",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/ARCHITECTURE.md",
+          "bytes": 943,
+          "sha256": "3ac371de99dbda4e52ec679a42412a3d7ed302e102c1e2c9b8a238820aab8a17",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/DECISIONS.md",
+          "bytes": 1206,
+          "sha256": "861f4f009419d3c649e40155c9f8781f565f2b23872918b51c867a43198dd42e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/PORTFOLIO.md",
+          "bytes": 4582,
+          "sha256": "c311f1a05c4779696b48990a0b0b598c1e6428ccb341ab975a79b88155ad6907",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence.",
+      "homepage": "https://american-option-engine.pages.dev"
+    },
+    {
+      "repo": "tech-stock-lab",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://tech-stock-lab.pages.dev",
+          "bytes": 1576,
+          "sha256": "cc9947acd851e81e58f68a013f9070911bdc92429890c256d2113c107c594cff",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/assets/evaluation.png",
+          "bytes": 131773,
+          "sha256": "d0a8304b0d40ea952a05c21756e148bd0208e275e28856adef3c49ab39a19614",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 1998,
+          "sha256": "396052fe8871ef3cd9c686bcbcc2619584e42cf18b5725fefd0fe2f9e077827a",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/DECISIONS.md",
+          "bytes": 1620,
+          "sha256": "dbf59c91a7edded112007e30ac9b9ff250b1f194b24967e42cf093dd6059cd9c",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/PORTFOLIO.md",
+          "bytes": 3983,
+          "sha256": "a20564d6d29169229cf16068de9e30c190bf5fd1212099720c26abc5bf83698c",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk.",
+      "homepage": "https://tech-stock-lab.pages.dev"
+    },
+    {
+      "repo": "disclosure-radar",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://disclosure-radar.pages.dev",
+          "bytes": 2851,
+          "sha256": "21d276260d9990f2cd48b2fdd6ccb6db91b9025350ad8c3029b67b30bc20bbe5",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/assets/disclosure-timing.png",
+          "bytes": 92039,
+          "sha256": "ec80ada373d73070517268b79115a1d6292bd94b6198363272165ecf59fef7ef",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/ARCHITECTURE.md",
+          "bytes": 1039,
+          "sha256": "fd583ba3b5f9a641328ac16f2acf7812551225f8d895f27e3d5998a52b8cab8e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/DECISIONS.md",
+          "bytes": 1199,
+          "sha256": "8f94652399d2a9c882779731c0c47a180d2010fe4e727d4b8db99a9928010373",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/PORTFOLIO.md",
+          "bytes": 8214,
+          "sha256": "479d80331cfb7230bed2e2fd3339c565f1a28125a318be5cc4b8fc57a3c7852b",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups.",
+      "homepage": "https://disclosure-radar.pages.dev"
+    },
+    {
+      "repo": "Mars-Rover-Terrain-Segmentation",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://mars-rover-terrain-segmentation.pages.dev",
+          "bytes": 653,
+          "sha256": "0c30d749368586cb85be6881cd7045aebc05abf370eb269bc65896d69cb9c5f2",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; font-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/assets/terrain-lab-desktop.png",
+          "bytes": 530650,
+          "sha256": "0513697c6ba0715c7ba5c5f487b0eac68723b070cfea5d6631577d1976ea0b35",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/architecture.md",
+          "bytes": 2069,
+          "sha256": "6c517ed3aeb6dcf28584f4d4b01e7f08d34a2f8e8766c7c0c613de5a37cf0203",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/DECISIONS.md",
+          "bytes": 1169,
+          "sha256": "3d1148248d1e1069476b84988aa7e7650395cf3f0a96640135fb5d6f3359f4dd",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/portfolio.md",
+          "bytes": 3720,
+          "sha256": "e74355037d732eda310aeacceac57a7bcad85b03b56328fda37a719c6c46e560",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.",
+      "homepage": "https://mars-rover-terrain-segmentation.pages.dev"
+    },
+    {
+      "repo": "Spacecraft-Anomaly-Project",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://spacecraft-anomaly-project.pages.dev",
+          "bytes": 458,
+          "sha256": "2e37b84ef40d6d81543da757cb4173c69b40f5d354c463fcde51434eea2f324d",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://spacecraft-anomaly-project.onrender.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Spacecraft-Anomaly-Project/main/docs/screenshots/telemetry-dashboard.png",
+          "bytes": 502325,
+          "sha256": "53371a84df2299eb75975d7d37c163fc75a71f7ec640bd4dc2bca6ebc3d8d7f7",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Spacecraft-Anomaly-Project/main/docs/ARCHITECTURE.md",
+          "bytes": 1452,
+          "sha256": "660d3fc0c3d4f3675c86c8a66a6746b95de20645ba1f96dd730df6ff89da771c",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Spacecraft-Anomaly-Project/main/docs/DECISIONS.md",
+          "bytes": 1230,
+          "sha256": "949349f85f460445874b73bea3907d691becdd3f09f23cab4f4912d6fa440003",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/Spacecraft-Anomaly-Project/main/README.md",
+          "bytes": 11851,
+          "sha256": "bf0a763680d0cd1b25c2a9d01575c7d4772abbc3cf2ef89446cd13313b21811e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard.",
+      "homepage": "https://spacecraft-anomaly-project.pages.dev"
+    },
+    {
+      "repo": "digit-sequence-cnn",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://digit-sequence-cnn.pages.dev",
+          "bytes": 1576,
+          "sha256": "cc9947acd851e81e58f68a013f9070911bdc92429890c256d2113c107c594cff",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png",
+          "bytes": 46360,
+          "sha256": "b671417c00a703643dfadfea73939f13bb509f0e46e718f258f1a0a9ddda51ca",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/ARCHITECTURE.md",
+          "bytes": 2115,
+          "sha256": "c92054b5c6079a6efe6d4da1f7d1d89998fbcfede98d8ffc22f110e362366e42",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/DECISIONS.md",
+          "bytes": 1713,
+          "sha256": "a6f67ab222f2201c356cc7262b2e4c9b9403a016537e5bedac4409c932483114",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/PORTFOLIO.md",
+          "bytes": 3257,
+          "sha256": "946ef23eb7a7ea019c440e5e4a8a6d9c3df116da9f590fd6a219e3f4d7c3cfef",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.",
+      "homepage": "https://digit-sequence-cnn.pages.dev"
+    },
+    {
+      "repo": "boston-housing-lab",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://boston-housing-lab.pages.dev",
+          "bytes": 1576,
+          "sha256": "cc9947acd851e81e58f68a013f9070911bdc92429890c256d2113c107c594cff",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/assets/evaluation.png",
+          "bytes": 79311,
+          "sha256": "92fe595e5c44e723160a7501148e04d359e969a1cd1001ab2d90df77177fe6b3",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 1827,
+          "sha256": "1d41be16c9552a8d2d3fcc85abe466d9de831b7f283cd16482a4020b20d8170b",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/DECISIONS.md",
+          "bytes": 1691,
+          "sha256": "a8e24c2da0a3d6fc340d6bb1bc19fe9a1ca725379720a5a36a697170413cfeae",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/PORTFOLIO.md",
+          "bytes": 3080,
+          "sha256": "d566dc2d343578b843d1bd6eeffb8e3eccb38ad9a904246c4aa4c29e1f04c7b3",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation.",
+      "homepage": "https://boston-housing-lab.pages.dev"
+    },
+    {
+      "repo": "cross-language-search",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://cross-language-search.pages.dev",
+          "bytes": 1576,
+          "sha256": "cc9947acd851e81e58f68a013f9070911bdc92429890c256d2113c107c594cff",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png",
+          "bytes": 43250,
+          "sha256": "8b487fe96eb449a046243f6340bfac997b18215a0d2735142d68522cca4ab6fd",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/ARCHITECTURE.md",
+          "bytes": 1837,
+          "sha256": "4cb3f2eaede5e306fab4634e630af1ede9cab71e1b91b20535dfb854125d1bea",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/DECISIONS.md",
+          "bytes": 2113,
+          "sha256": "4dad301da8094ea8a9388f8983e3ed775c1f84130a9b6f872d41e32fc783a81d",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/PORTFOLIO.md",
+          "bytes": 3891,
+          "sha256": "d2fc1e9dd43abf5aea057fcc6c0a94c3f4d4867673fab87aad2df0d8b612809f",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.",
+      "homepage": "https://cross-language-search.pages.dev"
+    },
+    {
+      "repo": "disaster-message-lab",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://disaster-message-lab.pages.dev",
+          "bytes": 1576,
+          "sha256": "cc9947acd851e81e58f68a013f9070911bdc92429890c256d2113c107c594cff",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/assets/evaluation.png",
+          "bytes": 55379,
+          "sha256": "249ce4557b547499bb44028961b022c0509c9afeebf029179de62a35fb277a44",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 2057,
+          "sha256": "06706f4e3c2610181b62e54dc3b5409a8dc2b0de3f7d616183e26be064d09e46",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/DECISIONS.md",
+          "bytes": 1605,
+          "sha256": "728b8e03ddd9c59bbe210a36ad89267fc6a7c812f24ecc74d79d5e7614c9dffd",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/PORTFOLIO.md",
+          "bytes": 3248,
+          "sha256": "a7c28ee2cc93693767c70ae29f2021c79eccdcbafd0c98fc83a4660ef5d1670e",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage.",
+      "homepage": "https://disaster-message-lab.pages.dev"
+    },
+    {
+      "repo": "sentinel-workbench",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://sentinel-workbench-3ey.pages.dev",
+          "bytes": 2947,
+          "sha256": "826cdf3bc989df85ae13a04430b481bbe1e4df809dacedfcee8b7efba244f7ac",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/sentinel-workbench/main/workbench/docs/assets/fixture-scan.png",
+          "bytes": 67634,
+          "sha256": "9008140e2b01b63e632bfa40f15a045526c486672876086d5abbfa7bda067e98",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/sentinel-workbench/main/workbench/docs/ARCHITECTURE.md",
+          "bytes": 925,
+          "sha256": "460107e530139c02fbc0be81181ca586ad66260c0f852f499fea76112c7f6e22",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/sentinel-workbench/main/workbench/docs/DECISIONS.md",
+          "bytes": 1256,
+          "sha256": "04236efbb5866e17b12dbc064746cbdece142af54b77eded5989e565ff74960a",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/sentinel-workbench/main/workbench/docs/PORTFOLIO.md",
+          "bytes": 3317,
+          "sha256": "e1191f815b813fced25cd234f6b4f5411c4afd5dc80b2a89e3c994bb9e6cd261",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner.",
+      "homepage": "https://sentinel-workbench-3ey.pages.dev"
+    },
+    {
+      "repo": "echo-canvas-lab",
+      "mode": "Interactive app",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://echo-canvas-lab.pages.dev",
+          "bytes": 4056,
+          "sha256": "31e41a42198a46af00b81a15a05f77ec423dcadb8badd0c5b7ab92ab686e8db8",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self'; style-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/echo-canvas-lab/main/docs/assets/reflection-paths.png",
+          "bytes": 94001,
+          "sha256": "40023e539e61a11bc139896ba54d9e1acfb06317b99ed2a85792642c58810464",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/echo-canvas-lab/main/docs/ARCHITECTURE.md",
+          "bytes": 961,
+          "sha256": "e12dac6c332e8c44fcb61f56cd09d8f7e71977e0f1adc21546feb7524bb5237d",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/echo-canvas-lab/main/docs/DECISIONS.md",
+          "bytes": 1172,
+          "sha256": "5823fc443fdec75b8a6251dc22010d86d7e482b85a8785a32aa9ca151a9f4bba",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/echo-canvas-lab/main/docs/PORTFOLIO.md",
+          "bytes": 4460,
+          "sha256": "f79cef5db3b0382c1be3347a13a873bf1624871d1997a3f0b7f145f0740ddbce",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls.",
+      "homepage": "https://echo-canvas-lab.pages.dev"
+    },
+    {
+      "repo": "crossbeam-review",
+      "mode": "Recorded results",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://crossbeam-review.pages.dev",
+          "bytes": 2918,
+          "sha256": "f3e8a6fce762da503971e2b8607c04158150b3635f336e6f3aed4b4538881da4",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/crossbeam-review/main/local_review/docs/assets/review-state.png",
+          "bytes": 66202,
+          "sha256": "0f2025853680f8ee468737ac66cc40b542c89740cbd210609bd74dc67568cf60",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/crossbeam-review/main/local_review/docs/ARCHITECTURE.md",
+          "bytes": 996,
+          "sha256": "b4cfc9ef1de4ade3e458ef1be98b77bb0bed88cf0112191a4e19774d806c9d93",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/crossbeam-review/main/local_review/docs/DECISIONS.md",
+          "bytes": 1243,
+          "sha256": "7e7e587b363faa7440e524d32240a9d14795fc13311df35e559b72c6aa4d860c",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/crossbeam-review/main/local_review/docs/PORTFOLIO.md",
+          "bytes": 5999,
+          "sha256": "1fe750daf02e504836b85f053e0dab5d8c59d98e4ad9c18dc342309445ca20bc",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        }
+      },
+      "public": true,
+      "description": "Evidence-linked local correction review with source-page quotes, human gates, and draft response exports.",
+      "homepage": "https://crossbeam-review.pages.dev"
+    },
+    {
+      "repo": "tcp-http-server",
+      "mode": "Native tool",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://tcp-http-server.pages.dev",
+          "bytes": 2971,
+          "sha256": "5545f3d6ee28cbaacb1fe82ef9c18eca499293d0f8f1ced3a41a7115573363b4",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/assets/browser-demo.png",
+          "bytes": 136709,
+          "sha256": "fd7c5a439ff7d32161e3443633964b74c6e03e488e8f1754a976624fe556ffe6",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/ARCHITECTURE.md",
+          "bytes": 1303,
+          "sha256": "80334bc0dd80c5439f7f19d5d0ef4e6d41718c850b0e703a9c297c9e932da3f0",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/DECISIONS.md",
+          "bytes": 1095,
+          "sha256": "1183d29a586048c0a48201a418c25ba2ee69e44cb9da37e8af1ad26b1eea441c",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/PORTFOLIO.md",
+          "bytes": 1734,
+          "sha256": "08757acd9a7738529742837574364a70e1fa62261b9032f3331d780f427b3219",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "engine.wasm": {
+          "status": 200,
+          "url": "https://tcp-http-server.pages.dev/engine.wasm",
+          "bytes": 47673,
+          "sha256": "1db41570e5fa6676963107ea284f3b5a90d05b8c58d734b99d07ff8a348262b0",
+          "content_type": "application/wasm",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "engine.mjs": {
+          "status": 200,
+          "url": "https://tcp-http-server.pages.dev/engine.mjs",
+          "bytes": 6343,
+          "sha256": "e21e34c62af8127bc821ed337e71f46e5ba2d0110e1f1415b2d92497f1c25834",
+          "content_type": "application/javascript",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "proof.json": {
+          "status": 200,
+          "url": "https://tcp-http-server.pages.dev/proof.json",
+          "bytes": 2074,
+          "sha256": "21a037ea0eb48f984b0b720bd07cbd0e5a7879c46659c09947a41be07d633813",
+          "content_type": "application/json",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "test-output.txt": {
+          "status": 200,
+          "url": "https://tcp-http-server.pages.dev/test-output.txt",
+          "bytes": 835,
+          "sha256": "c90cc4b58ee236d5c2658d0b0697e0b736c612388752dfad7c0861772e977b73",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      },
+      "public": true,
+      "description": "C11 TCP HTTP server with a pthread pool, handwritten parser and gzip/DEFLATE. Includes a live C/WebAssembly lab.",
+      "homepage": "https://tcp-http-server.pages.dev"
+    },
+    {
+      "repo": "resp-cache",
+      "mode": "Native tool",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://resp-cache.pages.dev",
+          "bytes": 2892,
+          "sha256": "955e7002b32b146051a28f6dd4d94e7fae39178aba21d9b27b63bd270456efcf",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/assets/browser-demo.png",
+          "bytes": 102425,
+          "sha256": "bb41110bf461398abd1ac43a5b4433ae2002f55dc7e67ea69fec929e17a1e45c",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/ARCHITECTURE.md",
+          "bytes": 1337,
+          "sha256": "309f87b0a34b38354c754a093664ef4f4e307fc7abae6f5177a7ac60528bb4de",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/DECISIONS.md",
+          "bytes": 1228,
+          "sha256": "ebb39494aaa5a9adf0ad639c425ce00823b6152e8f341ea137270e817682fc43",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/PORTFOLIO.md",
+          "bytes": 1866,
+          "sha256": "8939f37da9d3c9c34e1684b9e3e7ea7e8643f8fa374b51bec474a151d6031a20",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "engine.wasm": {
+          "status": 200,
+          "url": "https://resp-cache.pages.dev/engine.wasm",
+          "bytes": 22505,
+          "sha256": "fbd56ecea124bd8e79346d3ec333be2ff7112fa87aae19a0d6191c827415b3f7",
+          "content_type": "application/wasm",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "engine.mjs": {
+          "status": 200,
+          "url": "https://resp-cache.pages.dev/engine.mjs",
+          "bytes": 7128,
+          "sha256": "a60a94c9e160cd01bc325bb1b8060512d1cc41e981f869e4d77d4aff2e82ff5f",
+          "content_type": "application/javascript",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "proof.json": {
+          "status": 200,
+          "url": "https://resp-cache.pages.dev/proof.json",
+          "bytes": 1902,
+          "sha256": "f65b4c05c369577b87588a53f01d1e6b2a13eeef10468cf778634dd641d115f2",
+          "content_type": "application/json",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "test-output.txt": {
+          "status": 200,
+          "url": "https://resp-cache.pages.dev/test-output.txt",
+          "bytes": 857,
+          "sha256": "4c40b1f12422f201c127e8df5f75873e28abebf2d46622786d5d5a79543ee06d",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      },
+      "public": true,
+      "description": "C11 RESP2 cache with a non-blocking poll loop, pipelining and key expiration. Includes a live C/WebAssembly lab.",
+      "homepage": "https://resp-cache.pages.dev"
+    },
+    {
+      "repo": "unix-shell",
+      "mode": "Native tool",
+      "checks": {
+        "live": {
+          "status": 200,
+          "url": "https://unix-shell.pages.dev",
+          "bytes": 2890,
+          "sha256": "24ffaf1ed3cf40812a162d9a6954d50586dc0890ffbd91b804c5537bae88678f",
+          "content_type": "text/html; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "image": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/assets/browser-demo.png",
+          "bytes": 123155,
+          "sha256": "155f32dda45d00b90a6a0ff6c29b001a7e3562b1e8b58b273dd3fa3fa36a01ff",
+          "content_type": "image/png",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "architecture": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/ARCHITECTURE.md",
+          "bytes": 1261,
+          "sha256": "bab507207b821c46910e8f50e0a9f188b61a522b47c72159216fd774d839461d",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "decisions": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/DECISIONS.md",
+          "bytes": 1152,
+          "sha256": "e20670fa276ded9a3ee43e3fdb7593e380ef43d4ab83e7c24a48a2df669085db",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "portfolio": {
+          "status": 200,
+          "url": "https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/PORTFOLIO.md",
+          "bytes": 1783,
+          "sha256": "60d6d67a706b5ff06b8832231377c12aec02a35565969c3a1511b1d205399015",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+        },
+        "engine.wasm": {
+          "status": 200,
+          "url": "https://unix-shell.pages.dev/engine.wasm",
+          "bytes": 19252,
+          "sha256": "999b8d0777c764964bb8cdbdfaebd63c62eba6b8b81a4c07eecc95caea29de75",
+          "content_type": "application/wasm",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "engine.mjs": {
+          "status": 200,
+          "url": "https://unix-shell.pages.dev/engine.mjs",
+          "bytes": 6301,
+          "sha256": "5bd423659ea487e326058db8d837b04357379ddae07d73b602c4a2fe45057c76",
+          "content_type": "application/javascript",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "proof.json": {
+          "status": 200,
+          "url": "https://unix-shell.pages.dev/proof.json",
+          "bytes": 1901,
+          "sha256": "955a3dca702628be502ee5a78d6d433fbac01bf0b13a9c073faa75408d8ea851",
+          "content_type": "application/json",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        "test-output.txt": {
+          "status": 200,
+          "url": "https://unix-shell.pages.dev/test-output.txt",
+          "bytes": 1239,
+          "sha256": "2b6302f23726d6876edca6a407e9ca500648b9b10986f1fa035272e2c8ed42c7",
+          "content_type": "text/plain; charset=utf-8",
+          "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+        }
+      },
+      "public": true,
+      "description": "C11 Unix shell with fork/exec pipelines, quoting and file-descriptor redirection. Includes a live parser lab.",
+      "homepage": "https://unix-shell.pages.dev"
+    }
+  ]
+}

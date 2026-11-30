@@ -408,7 +408,7 @@
       "PDF",
       "JavaScript"
     ],
-    "limitation": "MIT fork extension of Mike Brown’s CrossBeam; examples are fictional and exports remain drafts.",
+    "limitation": "MIT fork extension of Mike Brown\u2019s CrossBeam; examples are fictional and exports remain drafts.",
     "decisions": "local_review/docs/DECISIONS.md",
     "image_kind": "Generated result figure",
     "deployment": "local_review/docs/DEPLOYMENT.md",
@@ -427,16 +427,17 @@
       "pthreads"
     ],
     "ownership": "Original implementation",
-    "evidence": "Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients.",
+    "evidence": "Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.",
     "limitation": "HTTP/1.1 subset, no TLS or chunked request decoding; bounded 1 KiB compressor match window.",
-    "image": "docs/assets/demo.png",
-    "image_kind": "Generated figure from captured native run",
+    "image": "docs/assets/browser-demo.png",
+    "image_kind": "Actual Chrome screenshot of the C/WebAssembly lab",
     "architecture": "docs/ARCHITECTURE.md",
     "decisions": "docs/DECISIONS.md",
     "portfolio": "docs/PORTFOLIO.md",
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Native tool",
-    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
+    "demo_status": "Live C parser, keep-alive and gzip lab; simulated socket I/O. Native threads and TCP are tested separately.",
+    "live_demo": "https://tcp-http-server.pages.dev"
   },
   {
     "repo": "resp-cache",
@@ -449,16 +450,17 @@
       "poll"
     ],
     "ownership": "Original implementation",
-    "evidence": "Five real-socket tests cover binary frames, half-close, expirations and 80 sessions across 24 client threads alongside a slow reader.",
+    "evidence": "Five real-socket tests cover binary frames, half-close, expirations and 80 sessions across 24 client threads alongside a slow reader. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.",
     "limitation": "Bounded in-memory RESP2 command subset; no persistence, replication, authentication or full Redis compatibility.",
-    "image": "docs/assets/demo.png",
-    "image_kind": "Generated figure from captured native run",
+    "image": "docs/assets/browser-demo.png",
+    "image_kind": "Actual Chrome screenshot of the C/WebAssembly lab",
     "architecture": "docs/ARCHITECTURE.md",
     "decisions": "docs/DECISIONS.md",
     "portfolio": "docs/PORTFOLIO.md",
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Native tool",
-    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
+    "demo_status": "Live C cache, RESP parsing and expiration, private to each tab. Native poll and TCP are tested separately.",
+    "live_demo": "https://resp-cache.pages.dev"
   },
   {
     "repo": "unix-shell",
@@ -471,15 +473,16 @@
       "Unix"
     ],
     "ownership": "Original implementation",
-    "evidence": "Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses.",
+    "evidence": "Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.",
     "limitation": "Small grammar; no expansions, background jobs, job control or full POSIX-shell conformance.",
-    "image": "docs/assets/demo.png",
-    "image_kind": "Generated figure from captured native run",
+    "image": "docs/assets/browser-demo.png",
+    "image_kind": "Actual Chrome screenshot of the C/WebAssembly lab",
     "architecture": "docs/ARCHITECTURE.md",
     "decisions": "docs/DECISIONS.md",
     "portfolio": "docs/PORTFOLIO.md",
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Native tool",
-    "demo_status": "Native POSIX executable; captured real run and reproducible integration tests"
+    "demo_status": "Live C lexer/parser and descriptor plan. Native fork, pipes and command execution are tested separately.",
+    "live_demo": "https://unix-shell.pages.dev"
   }
 ]

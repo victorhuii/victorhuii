@@ -240,15 +240,15 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Raw TCP HTTP Server — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/tcp-http-server) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/tcp-http-server) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://tcp-http-server.pages.dev) · [Hosting](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DEPLOYMENT.md)
 
-![Raw TCP HTTP Server: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/assets/demo.png)
+![Raw TCP HTTP Server: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/assets/browser-demo.png)
 
-*Generated figure from captured native run.*
+*Actual Chrome screenshot of the C/WebAssembly lab.*
 
-**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+**Demo:** Native tool. Live C parser, keep-alive and gzip lab; simulated socket I/O. Native threads and TCP are tested separately.
 
-**Evidence:** Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients.
+**Evidence:** Five real-socket tests; independent gzip decoding and compression checks; fragmented bodies, pipelining and concurrent clients. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.
 
 **Limit:** HTTP/1.1 subset, no TLS or chunked request decoding; bounded 1 KiB compressor match window.
 
@@ -257,15 +257,15 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>RESP Cache — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/resp-cache) · [Architecture](https://github.com/victorhuii/resp-cache/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/resp-cache/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/resp-cache/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/resp-cache/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/resp-cache) · [Architecture](https://github.com/victorhuii/resp-cache/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/resp-cache/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/resp-cache/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://resp-cache.pages.dev) · [Hosting](https://github.com/victorhuii/resp-cache/blob/main/docs/DEPLOYMENT.md)
 
-![RESP Cache: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/assets/demo.png)
+![RESP Cache: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/assets/browser-demo.png)
 
-*Generated figure from captured native run.*
+*Actual Chrome screenshot of the C/WebAssembly lab.*
 
-**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+**Demo:** Native tool. Live C cache, RESP parsing and expiration, private to each tab. Native poll and TCP are tested separately.
 
-**Evidence:** Five real-socket tests cover binary frames, half-close, expirations and 80 sessions across 24 client threads alongside a slow reader.
+**Evidence:** Five real-socket tests cover binary frames, half-close, expirations and 80 sessions across 24 client threads alongside a slow reader. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.
 
 **Limit:** Bounded in-memory RESP2 command subset; no persistence, replication, authentication or full Redis compatibility.
 
@@ -274,15 +274,15 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Mini Unix Shell — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/unix-shell) · [Architecture](https://github.com/victorhuii/unix-shell/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/unix-shell/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/unix-shell/blob/main/docs/PORTFOLIO.md) · [Hosting](https://github.com/victorhuii/unix-shell/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/unix-shell) · [Architecture](https://github.com/victorhuii/unix-shell/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/unix-shell/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/unix-shell/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://unix-shell.pages.dev) · [Hosting](https://github.com/victorhuii/unix-shell/blob/main/docs/DEPLOYMENT.md)
 
-![Mini Unix Shell: Generated figure from captured native run](https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/assets/demo.png)
+![Mini Unix Shell: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/assets/browser-demo.png)
 
-*Generated figure from captured native run.*
+*Actual Chrome screenshot of the C/WebAssembly lab.*
 
-**Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
+**Demo:** Native tool. Live C lexer/parser and descriptor plan. Native fork, pipes and command execution are tested separately.
 
-**Evidence:** Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses.
+**Evidence:** Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.
 
 **Limit:** Small grammar; no expansions, background jobs, job control or full POSIX-shell conformance.
 

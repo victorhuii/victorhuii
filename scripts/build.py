@@ -72,7 +72,7 @@ def links(p):
     items = [f"[Code]({repo_url(p)})", f"[Architecture]({file_url(p, 'architecture')})",
              f"[Choices]({file_url(p, 'decisions')})", f"[Evidence]({file_url(p, 'portfolio')})"]
     if 'live_demo' in p:
-        label = 'View results demo' if p['demo_kind'] == 'Recorded results' else 'Open app'
+        label = 'View results demo' if p['demo_kind'] == 'Recorded results' else 'Open browser lab' if p['demo_kind'] == 'Native tool' else 'Open app'
         items.append(f"[{label}]({p['live_demo']})")
     items.append(f"[Hosting]({file_url(p, 'deployment')})")
     return ' · '.join(items)

@@ -1,6 +1,6 @@
 # Demo hosting and deployment readiness
 
-[Project catalog](CATALOG.md) · [Editable registry](projects.json)
+[Project catalog](CATALOG.md) · [Editable registry](projects.json) · [Hosting audit and proof](docs/HOSTING_AUDIT.md)
 
 ## What is ready
 
@@ -54,14 +54,20 @@ Cross-language Search now serves attributed historical Wikipedia excerpts and de
 
 For Git-connected Pages, future pushes trigger builds. For direct uploads, publish a new build explicitly. The GitHub demo workflow validates and uploads a downloadable bundle; it does not itself authenticate to Cloudflare or deploy.
 
-Browser visual QA and actual-device listening were unavailable during this audit. A static build or healthy API cannot establish those checks. Cloudflare publishing access was available and the 16 new direct-upload deployments completed. Future direct-upload updates still require an authenticated local session.
+For the older 18 sites, browser visual QA and actual-device listening were unavailable during that earlier audit. The new native-core labs have separate actual Chrome checks described below. A static build or healthy API cannot establish those checks. Cloudflare publishing access was available and the 16 new direct-upload deployments completed. Future direct-upload updates still require an authenticated local session.
 
 Sources: [Pages static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).
 
-## Native infrastructure tools
+## Native infrastructure tools with live browser labs
 
-These three projects are native executables, not recorded-only substitutes for browser apps. Their defining features require operating-system TCP listeners, threads or fork/exec. Cloudflare Pages cannot provide those APIs. Each repository includes setup, captured real runs, architecture and integration checks; no arbitrary-command web endpoint or paid server was deployed.
+The three native executables now each have a Cloudflare page running their original C core through WebAssembly. These are interactive inputs and computed results. They share parser/algorithm source with the native tools; the browser does not run POSIX listeners, threads or child processes.
 
-- [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server): local pthread TCP service with custom gzip.
-- [RESP Cache](https://github.com/victorhuii/resp-cache): local non-blocking TCP cache.
-- [Mini Unix Shell](https://github.com/victorhuii/unix-shell): local interactive/script shell.
+| Project | Live lab | Native-only behavior | Evidence |
+| --- | --- | --- | --- |
+| Raw TCP HTTP Server | [Try HTTP/gzip](https://tcp-http-server.pages.dev) | TCP listener and pthread scheduling | [Proof and screenshots](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PROOF.md) |
+| RESP Cache | [Try cache commands](https://resp-cache.pages.dev) | Non-blocking poll/TCP loop and concurrent connections | [Proof and screenshots](https://github.com/victorhuii/resp-cache/blob/main/docs/PROOF.md) |
+| Mini Unix Shell | [Try parsing and descriptor plans](https://unix-shell.pages.dev) | fork/exec, real pipes, descriptor operations and command execution | [Proof and screenshots](https://github.com/victorhuii/unix-shell/blob/main/docs/PROOF.md) |
+
+All three were tested in real Chrome on desktop and a 390-pixel mobile viewport, in addition to 17 native integration tests and 23 C/WebAssembly behavior assertions. Browser CI repeats UI/core checks and uploads a static-site bundle and screenshots. Their Pages projects use direct upload; deploy changes explicitly using the per-project guide.
+
+There are now 21 catalog entries with Cloudflare URLs: 8 full interactive apps, 3 interactive native-core labs and 10 recorded-result sites. A recorded-result page is not a hosted full application. The table above continues to list the work those older projects need for full hosted functionality.
