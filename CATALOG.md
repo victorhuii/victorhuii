@@ -265,7 +265,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 
 **Demo:** Native tool. Native POSIX executable; captured real run and reproducible integration tests
 
-**Evidence:** Five real-socket tests cover binary values, fragmented frames, half-close, expirations and 80 concurrent clients.
+**Evidence:** Five real-socket tests cover binary frames, half-close, expirations and 80 sessions across 24 client threads alongside a slow reader.
 
 **Limit:** Bounded in-memory RESP2 command subset; no persistence, replication, authentication or full Redis compatibility.
 
