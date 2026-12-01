@@ -1,0 +1,212 @@
+[
+  {
+    "name": "4th-anniversary",
+    "html_url": "https://github.com/victorhuii/4th-anniversary",
+    "description": "An anniversary page with a pastel bouquet rendered in Canvas 2D.",
+    "fork": false,
+    "homepage": "https://victorhuii.github.io/4th-anniversary/"
+  },
+  {
+    "name": "american-option-engine",
+    "html_url": "https://github.com/victorhuii/american-option-engine",
+    "description": "European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence.",
+    "fork": false,
+    "homepage": "https://american-option-engine.pages.dev"
+  },
+  {
+    "name": "boston-housing-lab",
+    "html_url": "https://github.com/victorhuii/boston-housing-lab",
+    "description": "Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation.",
+    "fork": false,
+    "homepage": "https://boston-housing-lab.pages.dev"
+  },
+  {
+    "name": "cross-language-search",
+    "html_url": "https://github.com/victorhuii/cross-language-search",
+    "description": "German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.",
+    "fork": false,
+    "homepage": "https://cross-language-search.pages.dev"
+  },
+  {
+    "name": "crossbeam-review",
+    "html_url": "https://github.com/victorhuii/crossbeam-review",
+    "description": "Evidence-linked local correction review with source-page quotes, human gates, and draft response exports.",
+    "fork": true,
+    "homepage": "https://crossbeam-review.pages.dev"
+  },
+  {
+    "name": "digit-sequence-cnn",
+    "html_url": "https://github.com/victorhuii/digit-sequence-cnn",
+    "description": "CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.",
+    "fork": false,
+    "homepage": "https://digit-sequence-cnn.pages.dev"
+  },
+  {
+    "name": "disaster-message-lab",
+    "html_url": "https://github.com/victorhuii/disaster-message-lab",
+    "description": "Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage.",
+    "fork": false,
+    "homepage": "https://disaster-message-lab.pages.dev"
+  },
+  {
+    "name": "disclosure-radar",
+    "html_url": "https://github.com/victorhuii/disclosure-radar",
+    "description": "Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups.",
+    "fork": false,
+    "homepage": "https://disclosure-radar.pages.dev"
+  },
+  {
+    "name": "echo-canvas-lab",
+    "html_url": "https://github.com/victorhuii/echo-canvas-lab",
+    "description": "A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls.",
+    "fork": false,
+    "homepage": "https://echo-canvas-lab.pages.dev"
+  },
+  {
+    "name": "exchange-matching-engine",
+    "html_url": "https://github.com/victorhuii/exchange-matching-engine",
+    "description": "C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.",
+    "fork": false,
+    "homepage": "https://exchange-matching-engine.pages.dev"
+  },
+  {
+    "name": "fullstackfinalproject",
+    "html_url": "https://github.com/victorhuii/fullstackfinalproject",
+    "description": null,
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "market-data-replay",
+    "html_url": "https://github.com/victorhuii/market-data-replay",
+    "description": "Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.",
+    "fork": false,
+    "homepage": "https://market-data-replay.pages.dev"
+  },
+  {
+    "name": "market-research-lab",
+    "html_url": "https://github.com/victorhuii/market-research-lab",
+    "description": "Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox.",
+    "fork": false,
+    "homepage": "https://market-research-lab.pages.dev"
+  },
+  {
+    "name": "Mars-Rover-Terrain-Segmentation",
+    "html_url": "https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation",
+    "description": "Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.",
+    "fork": false,
+    "homepage": "https://mars-rover-terrain-segmentation.pages.dev"
+  },
+  {
+    "name": "mimicams",
+    "html_url": "https://github.com/victorhuii/mimicams",
+    "description": "Browser-local gesture and face tracking with MediaPipe and meme reactions.",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "optimal-execution-lab",
+    "html_url": "https://github.com/victorhuii/optimal-execution-lab",
+    "description": "Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation.",
+    "fork": false,
+    "homepage": "https://optimal-execution-lab.pages.dev"
+  },
+  {
+    "name": "pastel-bouquet",
+    "html_url": "https://github.com/victorhuii/pastel-bouquet",
+    "description": "A textured pastel bouquet painted stroke by stroke with React, TypeScript, and Canvas 2D.",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "personal_website",
+    "html_url": "https://github.com/victorhuii/personal_website",
+    "description": "Personal portfolio built with React and Vite, featuring project case studies, work experience, and photo collections.",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "portfolio-risk-engine",
+    "html_url": "https://github.com/victorhuii/portfolio-risk-engine",
+    "description": "Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics.",
+    "fork": false,
+    "homepage": "https://portfolio-risk-engine-a7b.pages.dev"
+  },
+  {
+    "name": "resp-cache",
+    "html_url": "https://github.com/victorhuii/resp-cache",
+    "description": "C11 RESP2 cache with a non-blocking poll loop, pipelining and key expiration. Includes a live C/WebAssembly lab.",
+    "fork": false,
+    "homepage": "https://resp-cache.pages.dev"
+  },
+  {
+    "name": "sentinel-workbench",
+    "html_url": "https://github.com/victorhuii/sentinel-workbench",
+    "description": "A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner.",
+    "fork": true,
+    "homepage": "https://sentinel-workbench-3ey.pages.dev"
+  },
+  {
+    "name": "Spacecraft-Anomaly-Project",
+    "html_url": "https://github.com/victorhuii/Spacecraft-Anomaly-Project",
+    "description": "Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard.",
+    "fork": false,
+    "homepage": "https://spacecraft-anomaly-project.pages.dev"
+  },
+  {
+    "name": "tcp-http-server",
+    "html_url": "https://github.com/victorhuii/tcp-http-server",
+    "description": "C11 TCP HTTP server with a pthread pool, handwritten parser and gzip/DEFLATE. Includes a live C/WebAssembly lab.",
+    "fork": false,
+    "homepage": "https://tcp-http-server.pages.dev"
+  },
+  {
+    "name": "tech-stock-lab",
+    "html_url": "https://github.com/victorhuii/tech-stock-lab",
+    "description": "Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk.",
+    "fork": false,
+    "homepage": "https://tech-stock-lab.pages.dev"
+  },
+  {
+    "name": "tracy",
+    "html_url": "https://github.com/victorhuii/tracy",
+    "description": "cute projects  for girlfriend",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "unix-shell",
+    "html_url": "https://github.com/victorhuii/unix-shell",
+    "description": "C11 Unix shell with fork/exec pipelines, quoting and file-descriptor redirection. Includes a live parser lab.",
+    "fork": false,
+    "homepage": "https://unix-shell.pages.dev"
+  },
+  {
+    "name": "vic-cams",
+    "html_url": "https://github.com/victorhuii/vic-cams",
+    "description": "React photo studio with analog film processing, local and remote photobooths, and optional private gallery backups.",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "victor-personal-website",
+    "html_url": "https://github.com/victorhuii/victor-personal-website",
+    "description": null,
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "victorhuii",
+    "html_url": "https://github.com/victorhuii/victorhuii",
+    "description": "Data science, data analyst, software engineering, and full stack.",
+    "fork": false,
+    "homepage": null
+  },
+  {
+    "name": "walk-forward-lab",
+    "html_url": "https://github.com/victorhuii/walk-forward-lab",
+    "description": "Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.",
+    "fork": false,
+    "homepage": "https://walk-forward-lab.pages.dev"
+  }
+]

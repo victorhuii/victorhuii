@@ -8,7 +8,7 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 
 **[Data Science](CATALOG.md#data-science) · [Software Engineering](CATALOG.md#software-engineering) · [Quant](CATALOG.md#quant)**
 
-[All projects](CATALOG.md) · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
+[All projects](CATALOG.md) · [All repositories](REPOSITORIES.md) · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
 
 ## Projects
 
