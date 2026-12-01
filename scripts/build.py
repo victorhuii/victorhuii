@@ -96,7 +96,7 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
 
 [Demos and evidence](CATALOG.md) · [All repositories](REPOSITORIES.md)
 
-## Projects
+## Featured projects
 
 '''
     for p in featured:
