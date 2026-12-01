@@ -50,3 +50,7 @@ The generator validates schema, unique repository names, safe relative paths and
 ## Reuse on a website
 
 Read the public `projects.json` as data. Repository URLs follow `https://github.com/victorhuii/{repo}` and raw image URLs follow `https://raw.githubusercontent.com/victorhuii/{repo}/main/{image}`. Cache that response rather than requesting it for every card. A small JSON registry keeps the portfolio portable without a hosted database.
+
+## Public repository directory
+
+Run `python3 scripts/update_repositories.py` to refresh `repositories.json` and `REPOSITORIES.md` from public GitHub metadata. No credentials or private repositories are used. Run with `--check` to verify the saved directory offline. The detailed project case studies remain in `projects.json`.
