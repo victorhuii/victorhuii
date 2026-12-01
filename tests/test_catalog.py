@@ -24,7 +24,9 @@ class CatalogTests(unittest.TestCase):
             for key in ('architecture','decisions','portfolio'):
                 self.assertIn(catalog.file_url(p,key),output['CATALOG.md'])
             self.assertIn(catalog.image_url(p),output['CATALOG.md'])
-        self.assertEqual(output['README.md'].count('<td '),sum('featured' in p for p in self.projects))
+        # Every registered project is visible directly on the profile, exactly once.
+        for p in self.projects:
+            self.assertEqual(output['README.md'].count(f"[{p['title']}]({catalog.repo_url(p)})"),1)
 
     def test_each_project_has_honest_demo_and_hosting_links(self):
         output=catalog.render(self.projects)

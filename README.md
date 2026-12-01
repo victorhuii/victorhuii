@@ -6,65 +6,72 @@
 
 Hi, I’m Victor. I build projects in data science, data analysis, software engineering, and full-stack development.
 
-**[Data Science](CATALOG.md#data-science) · [Software Engineering](CATALOG.md#software-engineering) · [Quant](CATALOG.md#quant)**
+**[Data Science](#data-science) · [Software Engineering](#software-engineering) · [Quant](#quant)**
 
-[All projects](CATALOG.md) · [All repositories](REPOSITORIES.md) · [Project data](projects.json) · [Hosting requirements](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)
+[Demos and evidence](CATALOG.md) · [All repositories](REPOSITORIES.md)
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/exchange-matching-engine">Exchange Matching Engine</a></h3>
-<a href="https://github.com/victorhuii/exchange-matching-engine"><img src="https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png" alt="Exchange Matching Engine: Generated matching demo figure" width="440"></a>
-<p>C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.</p>
-<p><sub>Original implementation · Generated matching demo figure</sub></p>
-<p><a href="https://exchange-matching-engine.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/market-data-replay">Market Data Replay</a></h3>
-<a href="https://github.com/victorhuii/market-data-replay"><img src="https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png" alt="Market Data Replay: Generated benchmark figure" width="440"></a>
-<p>Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.</p>
-<p><sub>Original implementation · Generated benchmark figure</sub></p>
-<p><a href="https://market-data-replay.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/walk-forward-lab">Walk-Forward Lab</a></h3>
-<a href="https://github.com/victorhuii/walk-forward-lab"><img src="https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png" alt="Walk-Forward Lab: Generated historical evaluation figure" width="440"></a>
-<p>Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty.</p>
-<p><sub>Original implementation · Generated historical evaluation figure</sub></p>
-<p><a href="https://walk-forward-lab.pages.dev">View results demo</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation">MarsTerrain</a></h3>
-<a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation"><img src="https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/assets/terrain-lab-desktop.png" alt="MarsTerrain: Actual interface screenshot" width="440"></a>
-<p>Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.</p>
-<p><sub>Original implementation · Actual interface screenshot · NASA/JPL-Caltech; AI4Mars</sub></p>
-<p><a href="https://mars-rover-terrain-segmentation.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md">Evidence</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/digit-sequence-cnn">Digit Sequence CNN</a></h3>
-<a href="https://github.com/victorhuii/digit-sequence-cnn"><img src="https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png" alt="Digit Sequence CNN: Generated held-out prediction figure" width="440"></a>
-<p>CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation.</p>
-<p><sub>Independent educational study · Generated held-out prediction figure</sub></p>
-<p><a href="https://digit-sequence-cnn.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/victorhuii/cross-language-search">Cross-language Search</a></h3>
-<a href="https://github.com/victorhuii/cross-language-search"><img src="https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png" alt="Cross-language Search: Generated retrieval evaluation figure" width="440"></a>
-<p>German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.</p>
-<p><sub>Independent educational study · Generated retrieval evaluation figure</sub></p>
-<p><a href="https://cross-language-search.pages.dev">Open app</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md">Demo setup</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md">Choices</a> · <a href="https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md">Evidence</a></p>
-</td>
-</tr>
-</table>
+### [Exchange Matching Engine](https://github.com/victorhuii/exchange-matching-engine)
 
-## Project index
+C++20 price-time matching with durable acknowledgments, idempotent retries, snapshots, and deterministic recovery.
 
-- [Data Science — 7 projects](CATALOG.md#data-science)
-- [Software Engineering — 8 projects](CATALOG.md#software-engineering)
-- [Quant — 6 projects](CATALOG.md#quant)
+*C++20 · Python · JavaScript · Original implementation.*
+
+[Results demo](https://exchange-matching-engine.pages.dev) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md)
+
+### [MarsTerrain](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation)
+
+Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.
+
+*PyTorch · ONNX · React · TypeScript · Original implementation.*
+
+[Live app](https://mars-rover-terrain-segmentation.pages.dev) · [Architecture](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md) · [Design choices](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md)
+
+### [Cross-language Search](https://github.com/victorhuii/cross-language-search)
+
+German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.
+
+*Python · NumPy · Independent educational study.*
+
+[Live app](https://cross-language-search.pages.dev) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md)
+
+### [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server)
+
+Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing.
+
+*C11 · POSIX · pthreads · Original implementation.*
+
+[Browser lab](https://tcp-http-server.pages.dev) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md)
+
+## More projects
+
+### Data Science
+
+- **[Tech Stock Lab](https://github.com/victorhuii/tech-stock-lab)** — Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk. [Live app](https://tech-stock-lab.pages.dev).
+- **[MissionGuard](https://github.com/victorhuii/Spacecraft-Anomaly-Project)** — Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard. [Live app](https://spacecraft-anomaly-project.pages.dev).
+- **[Digit Sequence CNN](https://github.com/victorhuii/digit-sequence-cnn)** — CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation. [Live app](https://digit-sequence-cnn.pages.dev).
+- **[Boston Housing Lab](https://github.com/victorhuii/boston-housing-lab)** — Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation. [Live app](https://boston-housing-lab.pages.dev).
+- **[Disaster Message Lab](https://github.com/victorhuii/disaster-message-lab)** — Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage. [Live app](https://disaster-message-lab.pages.dev).
+
+### Software Engineering
+
+- **[Market Data Replay](https://github.com/victorhuii/market-data-replay)** — Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery. [Results demo](https://market-data-replay.pages.dev).
+- **[Sentinel Workbench](https://github.com/victorhuii/sentinel-workbench)** — A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner. Attributed fork extension. [Results demo](https://sentinel-workbench-3ey.pages.dev).
+- **[Echo Canvas Lab](https://github.com/victorhuii/echo-canvas-lab)** — A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls. Independent educational recreation. [Live app](https://echo-canvas-lab.pages.dev).
+- **[CrossBeam Review](https://github.com/victorhuii/crossbeam-review)** — Evidence-linked local correction review with source-page quotes, human gates, and draft response exports. Attributed fork extension. [Results demo](https://crossbeam-review.pages.dev).
+- **[RESP Cache](https://github.com/victorhuii/resp-cache)** — Toy Redis-style string cache with incremental RESP2, a non-blocking poll loop, pipelining and monotonic key expirations. [Browser lab](https://resp-cache.pages.dev).
+- **[Mini Unix Shell](https://github.com/victorhuii/unix-shell)** — Quote-aware Unix shell with fork/exec pipelines, ordered file-descriptor redirection and parent-state builtins. [Browser lab](https://unix-shell.pages.dev).
+
+### Quant
+
+- **[Walk-Forward Lab](https://github.com/victorhuii/walk-forward-lab)** — Causal industry-allocation research with frozen selection, drift-aware costs, and dependence-aware historical uncertainty. [Results demo](https://walk-forward-lab.pages.dev).
+- **[MarketLab](https://github.com/victorhuii/market-research-lab)** — Local market-making research, explicit simulated fill assumptions, and a deterministic exchange sandbox. [Results demo](https://market-research-lab.pages.dev).
+- **[Portfolio Risk Engine](https://github.com/victorhuii/portfolio-risk-engine)** — Covariance estimates, exact empirical expected shortfall, risk attribution, and causal VaR forecast diagnostics. [Results demo](https://portfolio-risk-engine-a7b.pages.dev).
+- **[Optimal Execution Lab](https://github.com/victorhuii/optimal-execution-lab)** — Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation. [Results demo](https://optimal-execution-lab.pages.dev).
+- **[American Option Engine](https://github.com/victorhuii/american-option-engine)** — European and American put PDE pricing with policy iteration, projected SOR, Greeks, and grid-error evidence. [Results demo](https://american-option-engine.pages.dev).
+- **[Disclosure Radar](https://github.com/victorhuii/disclosure-radar)** — Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups. [Results demo](https://disclosure-radar.pages.dev).
+
+[MarketLab agent skill](https://github.com/victorhuii/market-research-lab/tree/main/agensi) — standalone Python research scripts, verified examples and an Agensi submission kit.
+
+[Full project catalog](CATALOG.md) · [Hosting details](DEPLOYMENTS.md) · [Update this profile](CONTRIBUTING.md)

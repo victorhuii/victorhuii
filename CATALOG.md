@@ -22,7 +22,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Tech Stock Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/tech-stock-lab) · [Architecture](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://tech-stock-lab.pages.dev) · [Hosting](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/tech-stock-lab) · [Architecture](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/PORTFOLIO.md) · [Live app](https://tech-stock-lab.pages.dev) · [Hosting](https://github.com/victorhuii/tech-stock-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Tech Stock Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/tech-stock-lab/main/docs/assets/evaluation.png)
 
@@ -39,7 +39,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>MarsTerrain — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation) · [Architecture](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md) · [Choices](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md) · [Open app](https://mars-rover-terrain-segmentation.pages.dev) · [Hosting](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation) · [Architecture](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md) · [Choices](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md) · [Live app](https://mars-rover-terrain-segmentation.pages.dev) · [Hosting](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DEPLOYMENT.md)
 
 ![MarsTerrain: Actual interface screenshot](https://raw.githubusercontent.com/victorhuii/Mars-Rover-Terrain-Segmentation/main/docs/assets/terrain-lab-desktop.png)
 
@@ -56,7 +56,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>MissionGuard — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/Spacecraft-Anomaly-Project) · [Architecture](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/README.md) · [Open app](https://spacecraft-anomaly-project.pages.dev) · [Hosting](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/Spacecraft-Anomaly-Project) · [Architecture](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/README.md) · [Live app](https://spacecraft-anomaly-project.pages.dev) · [Hosting](https://github.com/victorhuii/Spacecraft-Anomaly-Project/blob/main/docs/DEPLOYMENT.md)
 
 ![MissionGuard: Actual interface screenshot](https://raw.githubusercontent.com/victorhuii/Spacecraft-Anomaly-Project/main/docs/screenshots/telemetry-dashboard.png)
 
@@ -73,7 +73,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Digit Sequence CNN — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/digit-sequence-cnn) · [Architecture](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md) · [Open app](https://digit-sequence-cnn.pages.dev) · [Hosting](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/digit-sequence-cnn) · [Architecture](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/PORTFOLIO.md) · [Live app](https://digit-sequence-cnn.pages.dev) · [Hosting](https://github.com/victorhuii/digit-sequence-cnn/blob/main/docs/DEPLOYMENT.md)
 
 ![Digit Sequence CNN: Generated held-out prediction figure](https://raw.githubusercontent.com/victorhuii/digit-sequence-cnn/main/docs/assets/examples.png)
 
@@ -90,7 +90,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Boston Housing Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/boston-housing-lab) · [Architecture](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://boston-housing-lab.pages.dev) · [Hosting](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/boston-housing-lab) · [Architecture](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/PORTFOLIO.md) · [Live app](https://boston-housing-lab.pages.dev) · [Hosting](https://github.com/victorhuii/boston-housing-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Boston Housing Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/boston-housing-lab/main/docs/assets/evaluation.png)
 
@@ -107,7 +107,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Cross-language Search — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/cross-language-search) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md) · [Open app](https://cross-language-search.pages.dev) · [Hosting](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/cross-language-search) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md) · [Live app](https://cross-language-search.pages.dev) · [Hosting](https://github.com/victorhuii/cross-language-search/blob/main/docs/DEPLOYMENT.md)
 
 ![Cross-language Search: Generated retrieval evaluation figure](https://raw.githubusercontent.com/victorhuii/cross-language-search/main/docs/assets/evaluation.png)
 
@@ -124,7 +124,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Disaster Message Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/disaster-message-lab) · [Architecture](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://disaster-message-lab.pages.dev) · [Hosting](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/disaster-message-lab) · [Architecture](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/PORTFOLIO.md) · [Live app](https://disaster-message-lab.pages.dev) · [Hosting](https://github.com/victorhuii/disaster-message-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Disaster Message Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/disaster-message-lab/main/docs/assets/evaluation.png)
 
@@ -155,7 +155,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Exchange Matching Engine — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/exchange-matching-engine) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://exchange-matching-engine.pages.dev) · [Hosting](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/exchange-matching-engine) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md) · [Results demo](https://exchange-matching-engine.pages.dev) · [Hosting](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DEPLOYMENT.md)
 
 ![Exchange Matching Engine: Generated matching demo figure](https://raw.githubusercontent.com/victorhuii/exchange-matching-engine/main/docs/assets/matching-demo.png)
 
@@ -172,7 +172,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Market Data Replay — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/market-data-replay) · [Architecture](https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-data-replay.pages.dev) · [Hosting](https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/market-data-replay) · [Architecture](https://github.com/victorhuii/market-data-replay/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-data-replay/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-data-replay/blob/main/docs/PORTFOLIO.md) · [Results demo](https://market-data-replay.pages.dev) · [Hosting](https://github.com/victorhuii/market-data-replay/blob/main/docs/DEPLOYMENT.md)
 
 ![Market Data Replay: Generated benchmark figure](https://raw.githubusercontent.com/victorhuii/market-data-replay/main/docs/assets/replay-benchmark.png)
 
@@ -189,7 +189,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Sentinel Workbench — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/sentinel-workbench) · [Architecture](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/PORTFOLIO.md) · [View results demo](https://sentinel-workbench-3ey.pages.dev) · [Hosting](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/sentinel-workbench) · [Architecture](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/PORTFOLIO.md) · [Results demo](https://sentinel-workbench-3ey.pages.dev) · [Hosting](https://github.com/victorhuii/sentinel-workbench/blob/main/workbench/docs/DEPLOYMENT.md)
 
 ![Sentinel Workbench: Generated result figure](https://raw.githubusercontent.com/victorhuii/sentinel-workbench/main/workbench/docs/assets/fixture-scan.png)
 
@@ -206,7 +206,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Echo Canvas Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/echo-canvas-lab) · [Architecture](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/PORTFOLIO.md) · [Open app](https://echo-canvas-lab.pages.dev) · [Hosting](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/echo-canvas-lab) · [Architecture](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/PORTFOLIO.md) · [Live app](https://echo-canvas-lab.pages.dev) · [Hosting](https://github.com/victorhuii/echo-canvas-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Echo Canvas Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/echo-canvas-lab/main/docs/assets/reflection-paths.png)
 
@@ -223,7 +223,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>CrossBeam Review — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/crossbeam-review) · [Architecture](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/PORTFOLIO.md) · [View results demo](https://crossbeam-review.pages.dev) · [Hosting](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/crossbeam-review) · [Architecture](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/PORTFOLIO.md) · [Results demo](https://crossbeam-review.pages.dev) · [Hosting](https://github.com/victorhuii/crossbeam-review/blob/main/local_review/docs/DEPLOYMENT.md)
 
 ![CrossBeam Review: Generated result figure](https://raw.githubusercontent.com/victorhuii/crossbeam-review/main/local_review/docs/assets/review-state.png)
 
@@ -240,7 +240,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Raw TCP HTTP Server — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/tcp-http-server) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://tcp-http-server.pages.dev) · [Hosting](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/tcp-http-server) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md) · [Browser lab](https://tcp-http-server.pages.dev) · [Hosting](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DEPLOYMENT.md)
 
 ![Raw TCP HTTP Server: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/tcp-http-server/main/docs/assets/browser-demo.png)
 
@@ -257,7 +257,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>RESP Cache — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/resp-cache) · [Architecture](https://github.com/victorhuii/resp-cache/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/resp-cache/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/resp-cache/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://resp-cache.pages.dev) · [Hosting](https://github.com/victorhuii/resp-cache/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/resp-cache) · [Architecture](https://github.com/victorhuii/resp-cache/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/resp-cache/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/resp-cache/blob/main/docs/PORTFOLIO.md) · [Browser lab](https://resp-cache.pages.dev) · [Hosting](https://github.com/victorhuii/resp-cache/blob/main/docs/DEPLOYMENT.md)
 
 ![RESP Cache: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/resp-cache/main/docs/assets/browser-demo.png)
 
@@ -274,7 +274,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Mini Unix Shell — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/unix-shell) · [Architecture](https://github.com/victorhuii/unix-shell/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/unix-shell/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/unix-shell/blob/main/docs/PORTFOLIO.md) · [Open browser lab](https://unix-shell.pages.dev) · [Hosting](https://github.com/victorhuii/unix-shell/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/unix-shell) · [Architecture](https://github.com/victorhuii/unix-shell/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/unix-shell/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/unix-shell/blob/main/docs/PORTFOLIO.md) · [Browser lab](https://unix-shell.pages.dev) · [Hosting](https://github.com/victorhuii/unix-shell/blob/main/docs/DEPLOYMENT.md)
 
 ![Mini Unix Shell: Actual Chrome screenshot of the C/WebAssembly lab](https://raw.githubusercontent.com/victorhuii/unix-shell/main/docs/assets/browser-demo.png)
 
@@ -303,7 +303,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Walk-Forward Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/walk-forward-lab) · [Architecture](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://walk-forward-lab.pages.dev) · [Hosting](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/walk-forward-lab) · [Architecture](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/PORTFOLIO.md) · [Results demo](https://walk-forward-lab.pages.dev) · [Hosting](https://github.com/victorhuii/walk-forward-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Walk-Forward Lab: Generated historical evaluation figure](https://raw.githubusercontent.com/victorhuii/walk-forward-lab/main/docs/assets/evaluation.png)
 
@@ -320,7 +320,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>MarketLab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/market-research-lab) · [Architecture](https://github.com/victorhuii/market-research-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-research-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-research-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://market-research-lab.pages.dev) · [Hosting](https://github.com/victorhuii/market-research-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/market-research-lab) · [Architecture](https://github.com/victorhuii/market-research-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/market-research-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/market-research-lab/blob/main/docs/PORTFOLIO.md) · [Results demo](https://market-research-lab.pages.dev) · [Hosting](https://github.com/victorhuii/market-research-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![MarketLab: Generated result figure](https://raw.githubusercontent.com/victorhuii/market-research-lab/main/docs/assets/research-demo.png)
 
@@ -337,7 +337,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Portfolio Risk Engine — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/portfolio-risk-engine) · [Architecture](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://portfolio-risk-engine-a7b.pages.dev) · [Hosting](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/portfolio-risk-engine) · [Architecture](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/PORTFOLIO.md) · [Results demo](https://portfolio-risk-engine-a7b.pages.dev) · [Hosting](https://github.com/victorhuii/portfolio-risk-engine/blob/main/docs/DEPLOYMENT.md)
 
 ![Portfolio Risk Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/portfolio-risk-engine/main/docs/assets/risk-evidence.png)
 
@@ -354,7 +354,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Optimal Execution Lab — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/optimal-execution-lab) · [Architecture](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/PORTFOLIO.md) · [View results demo](https://optimal-execution-lab.pages.dev) · [Hosting](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/optimal-execution-lab) · [Architecture](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/PORTFOLIO.md) · [Results demo](https://optimal-execution-lab.pages.dev) · [Hosting](https://github.com/victorhuii/optimal-execution-lab/blob/main/docs/DEPLOYMENT.md)
 
 ![Optimal Execution Lab: Generated result figure](https://raw.githubusercontent.com/victorhuii/optimal-execution-lab/main/docs/assets/execution-study.png)
 
@@ -371,7 +371,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>American Option Engine — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/american-option-engine) · [Architecture](https://github.com/victorhuii/american-option-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/american-option-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/american-option-engine/blob/main/docs/PORTFOLIO.md) · [View results demo](https://american-option-engine.pages.dev) · [Hosting](https://github.com/victorhuii/american-option-engine/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/american-option-engine) · [Architecture](https://github.com/victorhuii/american-option-engine/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/american-option-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/american-option-engine/blob/main/docs/PORTFOLIO.md) · [Results demo](https://american-option-engine.pages.dev) · [Hosting](https://github.com/victorhuii/american-option-engine/blob/main/docs/DEPLOYMENT.md)
 
 ![American Option Engine: Generated result figure](https://raw.githubusercontent.com/victorhuii/american-option-engine/main/docs/assets/numerical-study.png)
 
@@ -388,7 +388,7 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 <details>
 <summary>Disclosure Radar — preview, evidence and tradeoffs</summary>
 
-[Code](https://github.com/victorhuii/disclosure-radar) · [Architecture](https://github.com/victorhuii/disclosure-radar/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disclosure-radar/blob/main/docs/PORTFOLIO.md) · [View results demo](https://disclosure-radar.pages.dev) · [Hosting](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DEPLOYMENT.md)
+[Code](https://github.com/victorhuii/disclosure-radar) · [Architecture](https://github.com/victorhuii/disclosure-radar/blob/main/docs/ARCHITECTURE.md) · [Choices](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/disclosure-radar/blob/main/docs/PORTFOLIO.md) · [Results demo](https://disclosure-radar.pages.dev) · [Hosting](https://github.com/victorhuii/disclosure-radar/blob/main/docs/DEPLOYMENT.md)
 
 ![Disclosure Radar: Generated result figure](https://raw.githubusercontent.com/victorhuii/disclosure-radar/main/docs/assets/disclosure-timing.png)
 

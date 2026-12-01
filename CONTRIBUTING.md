@@ -11,6 +11,8 @@
 
 New images and documentation must already be committed in the linked project repository. Paths are relative to that repository’s `main` branch, use `/`, and are case-sensitive. Images remain in their source repositories, so updating an existing image does not require copying it here.
 
+The profile leads with four featured projects, then lists every remaining registered project by category. Screenshots, detailed evidence and limitations stay in CATALOG.md. Set or remove `featured` to change the highlights; all projects remain visible on the profile.
+
 ## Fields
 
 | Field | What to enter |
@@ -25,7 +27,7 @@ New images and documentation must already be committed in the linked project rep
 | `image`, `image_kind` | Existing image path and an honest label such as “Actual interface screenshot” or “Generated result figure” |
 | `image_credit` | Optional credit when imagery requires it |
 | `architecture`, `decisions`, `portfolio` | Existing Markdown paths in the project repository |
-| `featured` | Optional unique rank from 1 through 6; omit for catalog-only projects |
+| `featured` | Optional unique rank from 1 through 6; omit for the compact categorized list |
 | `deployment` | Deployment guide path in the project repository |
 | `demo_kind`, `demo_status` | Interactive app, recorded results, or native tool; precise live/prepared status |
 | `live_demo` | Optional HTTPS URL; omit unless there is a deployed demo |

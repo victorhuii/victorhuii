@@ -17,11 +17,11 @@
     "limitation": "Synthetic local exchange; measured throughput is not production venue latency.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated matching demo figure",
-    "featured": 1,
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Recorded results",
     "demo_status": "Deployment verified by HTTP",
-    "live_demo": "https://exchange-matching-engine.pages.dev"
+    "live_demo": "https://exchange-matching-engine.pages.dev",
+    "featured": 1
   },
   {
     "repo": "market-data-replay",
@@ -40,7 +40,6 @@
     "limitation": "No live feed, PCAP parser or retransmission requester; checksum is not authentication.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated benchmark figure",
-    "featured": 2,
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Recorded results",
     "demo_status": "Deployment verified by HTTP",
@@ -64,7 +63,6 @@
     "limitation": "Research baskets are not directly investable; the published study does not establish a reliable edge.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated historical evaluation figure",
-    "featured": 3,
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Recorded results",
     "demo_status": "Deployment verified by HTTP",
@@ -223,12 +221,12 @@
     "limitation": "Research model; imagery credited to NASA/JPL-Caltech and AI4Mars.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Actual interface screenshot",
-    "featured": 4,
     "live_demo": "https://mars-rover-terrain-segmentation.pages.dev",
     "image_credit": "NASA/JPL-Caltech; AI4Mars",
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Interactive app",
-    "demo_status": "Deployment verified by HTTP"
+    "demo_status": "Deployment verified by HTTP",
+    "featured": 2
   },
   {
     "repo": "Spacecraft-Anomaly-Project",
@@ -271,7 +269,6 @@
     "limitation": "Fixed-width synthetic compositions; no unrestricted scene-text or real-world OCR claim.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated held-out prediction figure",
-    "featured": 5,
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Interactive app",
     "demo_status": "Working browser application; numerical and hosted asset checks passed",
@@ -317,11 +314,11 @@
     "limitation": "Historical benchmark, long queries and modest sample; no state-of-the-art multilingual-search claim.",
     "decisions": "docs/DECISIONS.md",
     "image_kind": "Generated retrieval evaluation figure",
-    "featured": 6,
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Interactive app",
     "demo_status": "Working browser application; numerical and hosted asset checks passed",
-    "live_demo": "https://cross-language-search.pages.dev"
+    "live_demo": "https://cross-language-search.pages.dev",
+    "featured": 3
   },
   {
     "repo": "disaster-message-lab",
@@ -437,7 +434,8 @@
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Native tool",
     "demo_status": "Live C parser, keep-alive and gzip lab; simulated socket I/O. Native threads and TCP are tested separately.",
-    "live_demo": "https://tcp-http-server.pages.dev"
+    "live_demo": "https://tcp-http-server.pages.dev",
+    "featured": 4
   },
   {
     "repo": "resp-cache",
