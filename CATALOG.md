@@ -151,6 +151,9 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 | [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server) | Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing. | C11, POSIX, pthreads | Original implementation |
 | [RESP Cache](https://github.com/victorhuii/resp-cache) | Toy Redis-style string cache with incremental RESP2, a non-blocking poll loop, pipelining and monotonic key expirations. | C11, POSIX, poll | Original implementation |
 | [Mini Unix Shell](https://github.com/victorhuii/unix-shell) | Quote-aware Unix shell with fork/exec pipelines, ordered file-descriptor redirection and parent-state builtins. | C11, POSIX, Unix | Original implementation |
+| [GridCrosswalk](https://github.com/victorhuii/gridcrosswalk) | Evidence-backed retrieval for mapping historical FERC Form 1 utility filing rows to modern XBRL concepts. | Python, SQLite FTS5, MCP | Original implementation |
+| [SceneLedger](https://github.com/victorhuii/scene-ledger) | Versioned Sentinel-2 catalog search with exact polygon intersection, snapshot-bound pagination and verifiable page receipts. | Python, SQLite R-tree, Shapely, MCP | Original implementation |
+| [Transit Reconcile](https://github.com/victorhuii/transit-reconcile) | Auditable trip reconciliation across archived MBTA Blue Line observations and historical GTFS schedules. | Python, DuckDB, GTFS, MCP | Original implementation |
 
 <details>
 <summary>Exchange Matching Engine — preview, evidence and tradeoffs</summary>
@@ -285,6 +288,57 @@ Browse by subject, use your browser’s Find to search names or technologies, or
 **Evidence:** Seven real-process tests include a 30,000-line pipeline, quoting, redirections, builtin state and exit statuses. Actual Chrome interaction checks, mobile screenshots and source/artifact hashes are linked in the repository.
 
 **Limit:** Small grammar; no expansions, background jobs, job control or full POSIX-shell conformance.
+
+</details>
+
+<details>
+<summary>GridCrosswalk — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/gridcrosswalk) · [Architecture](https://github.com/victorhuii/gridcrosswalk/blob/main/ARCHITECTURE.md) · [Evidence](https://github.com/victorhuii/gridcrosswalk/blob/main/docs/PORTFOLIO.md) · [Results demo](https://gridcrosswalk.pages.dev) · [Hosting](https://github.com/victorhuii/gridcrosswalk/blob/main/DEPLOYMENT.md)
+
+![GridCrosswalk: Actual recorded walkthrough screenshot](https://raw.githubusercontent.com/victorhuii/gridcrosswalk/main/docs/screenshots/review-desktop.png)
+
+*Actual recorded walkthrough screenshot.*
+
+**Demo:** Recorded results. Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.
+
+**Evidence:** 91.1% Recall@1 on 360 judged family-held-out rows versus 87.2% for Jaccard and 86.9% for BM25. Equal weighting of distinct labels yielded 88.2% hybrid Recall@1.
+
+**Limit:** A single schedule family supplied 316 of the 360 judged rows. Independently labeled no-match cases are unavailable.
+
+</details>
+
+<details>
+<summary>SceneLedger — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/scene-ledger) · [Architecture](https://github.com/victorhuii/scene-ledger/blob/main/ARCHITECTURE.md) · [Evidence](https://github.com/victorhuii/scene-ledger/blob/main/docs/PORTFOLIO.md) · [Results demo](https://scene-ledger.pages.dev) · [Hosting](https://github.com/victorhuii/scene-ledger/blob/main/DEPLOYMENT.md)
+
+![SceneLedger: Actual recorded walkthrough screenshot](https://raw.githubusercontent.com/victorhuii/scene-ledger/main/docs/screenshots/desktop.png)
+
+*Actual recorded walkthrough screenshot.*
+
+**Demo:** Recorded results. Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.
+
+**Evidence:** Independent geometry checks agreed on all 234 real scene matches. The old cursor preserved all 1,000 IDs across a synthetic publication. The R-tree pruned 87.6% of candidates on the 4,000-scene synthetic workload.
+
+**Limit:** The real capture covers one region. On the 30-scene audit sample, indexed search was slightly slower than the full scan.
+
+</details>
+
+<details>
+<summary>Transit Reconcile — preview, evidence and tradeoffs</summary>
+
+[Code](https://github.com/victorhuii/transit-reconcile) · [Architecture](https://github.com/victorhuii/transit-reconcile/blob/main/ARCHITECTURE.md) · [Evidence](https://github.com/victorhuii/transit-reconcile/blob/main/docs/PORTFOLIO.md) · [Results demo](https://transit-reconcile.pages.dev) · [Hosting](https://github.com/victorhuii/transit-reconcile/blob/main/DEPLOYMENT.md)
+
+![Transit Reconcile: Actual recorded walkthrough screenshot](https://raw.githubusercontent.com/victorhuii/transit-reconcile/main/docs/screenshots/desktop.png)
+
+*Actual recorded walkthrough screenshot.*
+
+**Demo:** Recorded results. Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.
+
+**Evidence:** Ordered stop alignment recovered 949 of 1,264 issued masked trip IDs versus 409 for nearest-time matching on the same pool across four held-out dates.
+
+**Limit:** The policy missed the 90% development precision target. Naturally unmatched groups lack independently verified assignments.
 
 </details>
 

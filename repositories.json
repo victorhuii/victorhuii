@@ -77,6 +77,13 @@
     "homepage": null
   },
   {
+    "name": "gridcrosswalk",
+    "html_url": "https://github.com/victorhuii/gridcrosswalk",
+    "description": "Evidence-backed schema mapping for historical FERC Form 1 utility filings and modern XBRL concepts.",
+    "fork": false,
+    "homepage": "https://gridcrosswalk.pages.dev/"
+  },
+  {
     "name": "market-data-replay",
     "html_url": "https://github.com/victorhuii/market-data-replay",
     "description": "Bounded ITCH-subset decoding and MoldUDP64 replay with sequence checks, overlapping retransmissions, and atomic packet recovery.",
@@ -140,6 +147,13 @@
     "homepage": "https://resp-cache.pages.dev"
   },
   {
+    "name": "scene-ledger",
+    "html_url": "https://github.com/victorhuii/scene-ledger",
+    "description": "Reproducible Sentinel-2 scene search with spatial indexes, snapshot-bound cursors and verifiable receipts.",
+    "fork": false,
+    "homepage": "https://scene-ledger.pages.dev/"
+  },
+  {
     "name": "sentinel-workbench",
     "html_url": "https://github.com/victorhuii/sentinel-workbench",
     "description": "A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner.",
@@ -173,6 +187,13 @@
     "description": "cute projects  for girlfriend",
     "fork": false,
     "homepage": null
+  },
+  {
+    "name": "transit-reconcile",
+    "html_url": "https://github.com/victorhuii/transit-reconcile",
+    "description": "Evidence-backed MBTA trip reconciliation with historical GTFS, stop-sequence matching and local MCP.",
+    "fork": false,
+    "homepage": "https://transit-reconcile.pages.dev/"
   },
   {
     "name": "unix-shell",

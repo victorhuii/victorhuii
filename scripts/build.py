@@ -73,8 +73,10 @@ def demo_label(p):
 
 
 def links(p):
-    items = [f"[Code]({repo_url(p)})", f"[Architecture]({file_url(p, 'architecture')})",
-             f"[Choices]({file_url(p, 'decisions')})", f"[Evidence]({file_url(p, 'portfolio')})"]
+    items = [f"[Code]({repo_url(p)})", f"[Architecture]({file_url(p, 'architecture')})"]
+    if p["decisions"] != p["architecture"]:
+        items.append(f"[Choices]({file_url(p, 'decisions')})")
+    items.append(f"[Evidence]({file_url(p, 'portfolio')})")
     if 'live_demo' in p:
         items.append(f"[{demo_label(p)}]({p['live_demo']})")
     items.append(f"[Hosting]({file_url(p, 'deployment')})")
@@ -105,7 +107,10 @@ Hi, I’m Victor. I build projects in data science, data analysis, software engi
         items=[]
         if 'live_demo' in p:
             items.append(f"[{demo_label(p)}]({p['live_demo']})")
-        items.extend(f"[{label}]({file_url(p,key)})" for key,label in [('architecture','Architecture'),('decisions','Design choices'),('portfolio','Evidence')])
+        items.append(f"[Architecture]({file_url(p, 'architecture')})")
+        if p['decisions'] != p['architecture']:
+            items.append(f"[Design choices]({file_url(p, 'decisions')})")
+        items.append(f"[Evidence]({file_url(p, 'portfolio')})")
         readme += ' · '.join(items)+'\n\n'
     readme += '## More projects\n\n'
     for cat in CATEGORIES:

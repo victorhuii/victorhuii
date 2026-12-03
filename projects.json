@@ -226,7 +226,7 @@
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Interactive app",
     "demo_status": "Deployment verified by HTTP",
-    "featured": 2
+    "featured": 3
   },
   {
     "repo": "Spacecraft-Anomaly-Project",
@@ -317,8 +317,7 @@
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Interactive app",
     "demo_status": "Working browser application; numerical and hosted asset checks passed",
-    "live_demo": "https://cross-language-search.pages.dev",
-    "featured": 3
+    "live_demo": "https://cross-language-search.pages.dev"
   },
   {
     "repo": "disaster-message-lab",
@@ -405,7 +404,7 @@
       "PDF",
       "JavaScript"
     ],
-    "limitation": "MIT fork extension of Mike Brown\u2019s CrossBeam; examples are fictional and exports remain drafts.",
+    "limitation": "MIT fork extension of Mike Brown’s CrossBeam; examples are fictional and exports remain drafts.",
     "decisions": "local_review/docs/DECISIONS.md",
     "image_kind": "Generated result figure",
     "deployment": "local_review/docs/DEPLOYMENT.md",
@@ -434,8 +433,7 @@
     "deployment": "docs/DEPLOYMENT.md",
     "demo_kind": "Native tool",
     "demo_status": "Live C parser, keep-alive and gzip lab; simulated socket I/O. Native threads and TCP are tested separately.",
-    "live_demo": "https://tcp-http-server.pages.dev",
-    "featured": 4
+    "live_demo": "https://tcp-http-server.pages.dev"
   },
   {
     "repo": "resp-cache",
@@ -482,5 +480,78 @@
     "demo_kind": "Native tool",
     "demo_status": "Live C lexer/parser and descriptor plan. Native fork, pipes and command execution are tested separately.",
     "live_demo": "https://unix-shell.pages.dev"
+  },
+  {
+    "repo": "gridcrosswalk",
+    "title": "GridCrosswalk",
+    "summary": "Evidence-backed retrieval for mapping historical FERC Form 1 utility filing rows to modern XBRL concepts.",
+    "evidence": "91.1% Recall@1 on 360 judged family-held-out rows versus 87.2% for Jaccard and 86.9% for BM25. Equal weighting of distinct labels yielded 88.2% hybrid Recall@1.",
+    "limitation": "A single schedule family supplied 316 of the 360 judged rows. Independently labeled no-match cases are unavailable.",
+    "image": "docs/screenshots/review-desktop.png",
+    "stack": [
+      "Python",
+      "SQLite FTS5",
+      "MCP"
+    ],
+    "category": "Software Engineering",
+    "ownership": "Original implementation",
+    "architecture": "ARCHITECTURE.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "decisions": "ARCHITECTURE.md",
+    "image_kind": "Actual recorded walkthrough screenshot",
+    "deployment": "DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.",
+    "live_demo": "https://gridcrosswalk.pages.dev",
+    "featured": 2
+  },
+  {
+    "repo": "scene-ledger",
+    "title": "SceneLedger",
+    "summary": "Versioned Sentinel-2 catalog search with exact polygon intersection, snapshot-bound pagination and verifiable page receipts.",
+    "evidence": "Independent geometry checks agreed on all 234 real scene matches. The old cursor preserved all 1,000 IDs across a synthetic publication. The R-tree pruned 87.6% of candidates on the 4,000-scene synthetic workload.",
+    "limitation": "The real capture covers one region. On the 30-scene audit sample, indexed search was slightly slower than the full scan.",
+    "image": "docs/screenshots/desktop.png",
+    "stack": [
+      "Python",
+      "SQLite R-tree",
+      "Shapely",
+      "MCP"
+    ],
+    "category": "Software Engineering",
+    "ownership": "Original implementation",
+    "architecture": "ARCHITECTURE.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "decisions": "ARCHITECTURE.md",
+    "image_kind": "Actual recorded walkthrough screenshot",
+    "deployment": "DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.",
+    "live_demo": "https://scene-ledger.pages.dev",
+    "featured": 4
+  },
+  {
+    "repo": "transit-reconcile",
+    "title": "Transit Reconcile",
+    "summary": "Auditable trip reconciliation across archived MBTA Blue Line observations and historical GTFS schedules.",
+    "evidence": "Ordered stop alignment recovered 949 of 1,264 issued masked trip IDs versus 409 for nearest-time matching on the same pool across four held-out dates.",
+    "limitation": "The policy missed the 90% development precision target. Naturally unmatched groups lack independently verified assignments.",
+    "image": "docs/screenshots/desktop.png",
+    "stack": [
+      "Python",
+      "DuckDB",
+      "GTFS",
+      "MCP"
+    ],
+    "category": "Software Engineering",
+    "ownership": "Original implementation",
+    "architecture": "ARCHITECTURE.md",
+    "portfolio": "docs/PORTFOLIO.md",
+    "decisions": "ARCHITECTURE.md",
+    "image_kind": "Actual recorded walkthrough screenshot",
+    "deployment": "DEPLOYMENT.md",
+    "demo_kind": "Recorded results",
+    "demo_status": "Published Cloudflare walkthrough of recorded results. Arbitrary queries run through the local CLI or MCP.",
+    "live_demo": "https://transit-reconcile.pages.dev"
   }
 ]

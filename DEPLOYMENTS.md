@@ -6,7 +6,17 @@
 
 Two existing Pages frontends responded HTTP 200: [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev/) and [MissionGuard](https://spacecraft-anomaly-project.pages.dev/). MissionGuard’s Render `/health`, `/channels` and `/models` endpoints responded successfully; its data responses allow the exact Pages origin through CORS. A health check does not establish uninterrupted service or browser/device correctness.
 
-8 projects now have working interactive applications: [Tech Stock Lab](https://tech-stock-lab.pages.dev), [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev), [MissionGuard](https://spacecraft-anomaly-project.pages.dev), [Digit Sequence CNN](https://digit-sequence-cnn.pages.dev), [Boston Housing Lab](https://boston-housing-lab.pages.dev), [Cross-language Search](https://cross-language-search.pages.dev), [Disaster Message Lab](https://disaster-message-lab.pages.dev), [Echo Canvas Lab](https://echo-canvas-lab.pages.dev). The remaining 10 sites still present recorded evidence and are labeled accordingly. The recorded-only pages are being replaced with working applications; their existing full local implementations remain available until those ports are completed.
+8 projects now have working interactive applications: [Tech Stock Lab](https://tech-stock-lab.pages.dev), [MarsTerrain](https://mars-rover-terrain-segmentation.pages.dev), [MissionGuard](https://spacecraft-anomaly-project.pages.dev), [Digit Sequence CNN](https://digit-sequence-cnn.pages.dev), [Boston Housing Lab](https://boston-housing-lab.pages.dev), [Cross-language Search](https://cross-language-search.pages.dev), [Disaster Message Lab](https://disaster-message-lab.pages.dev), [Echo Canvas Lab](https://echo-canvas-lab.pages.dev). Thirteen sites serve recorded evidence or walkthroughs, and three provide interactive native-core browser labs.
+
+## Recorded retrieval walkthroughs
+
+| Project | Walkthrough | Arbitrary queries |
+| --- | --- | --- |
+| GridCrosswalk | [FERC mapping review](https://gridcrosswalk.pages.dev) | [Local Python, SQLite, and stdio MCP](https://github.com/victorhuii/gridcrosswalk/blob/main/DEPLOYMENT.md) |
+| SceneLedger | [Sentinel-2 snapshot replay](https://scene-ledger.pages.dev) | [Local Python, SQLite, Shapely, and stdio MCP](https://github.com/victorhuii/scene-ledger/blob/main/DEPLOYMENT.md) |
+| Transit Reconcile | [Archived MBTA case review](https://transit-reconcile.pages.dev) | [Local Python, DuckDB, and stdio MCP](https://github.com/victorhuii/transit-reconcile/blob/main/DEPLOYMENT.md) |
+
+Cloudflare Pages serves recorded cases and measured results. Each project contains a verified local install and a read-only MCP interface.
 
 ## Pages alone
 
@@ -70,4 +80,4 @@ The three native executables now each have a Cloudflare page running their origi
 
 All three were tested in real Chrome on desktop and a 390-pixel mobile viewport, in addition to 17 native integration tests and 23 C/WebAssembly behavior assertions. Browser CI repeats UI/core checks and uploads a static-site bundle and screenshots. Their Pages projects use direct upload; deploy changes explicitly using the per-project guide.
 
-There are now 21 catalog entries with Cloudflare URLs: 8 full interactive apps, 3 interactive native-core labs and 10 recorded-result sites. A recorded-result page is not a hosted full application. The table above continues to list the work those older projects need for full hosted functionality.
+The catalog has 24 verified Cloudflare URLs across 8 interactive apps, 3 browser labs and 13 recorded demos. See each project’s setup guide for its live local functionality.

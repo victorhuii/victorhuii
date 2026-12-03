@@ -20,6 +20,14 @@ C++20 price-time matching with durable acknowledgments, idempotent retries, snap
 
 [Results demo](https://exchange-matching-engine.pages.dev) · [Architecture](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/exchange-matching-engine/blob/main/docs/PORTFOLIO.md)
 
+### [GridCrosswalk](https://github.com/victorhuii/gridcrosswalk)
+
+Evidence-backed retrieval for mapping historical FERC Form 1 utility filing rows to modern XBRL concepts.
+
+*Python · SQLite FTS5 · MCP · Original implementation.*
+
+[Results demo](https://gridcrosswalk.pages.dev) · [Architecture](https://github.com/victorhuii/gridcrosswalk/blob/main/ARCHITECTURE.md) · [Evidence](https://github.com/victorhuii/gridcrosswalk/blob/main/docs/PORTFOLIO.md)
+
 ### [MarsTerrain](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation)
 
 Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and source-aware expert evaluation.
@@ -28,21 +36,13 @@ Browser-local terrain segmentation with a frozen ONNX model, mask overlays, and 
 
 [Live app](https://mars-rover-terrain-segmentation.pages.dev) · [Architecture](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/architecture.md) · [Design choices](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/Mars-Rover-Terrain-Segmentation/blob/main/docs/portfolio.md)
 
-### [Cross-language Search](https://github.com/victorhuii/cross-language-search)
+### [SceneLedger](https://github.com/victorhuii/scene-ledger)
 
-German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements.
+Versioned Sentinel-2 catalog search with exact polygon intersection, snapshot-bound pagination and verifiable page receipts.
 
-*Python · NumPy · Independent educational study.*
+*Python · SQLite R-tree · Shapely · MCP · Original implementation.*
 
-[Live app](https://cross-language-search.pages.dev) · [Architecture](https://github.com/victorhuii/cross-language-search/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/cross-language-search/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/cross-language-search/blob/main/docs/PORTFOLIO.md)
-
-### [Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server)
-
-Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing.
-
-*C11 · POSIX · pthreads · Original implementation.*
-
-[Browser lab](https://tcp-http-server.pages.dev) · [Architecture](https://github.com/victorhuii/tcp-http-server/blob/main/docs/ARCHITECTURE.md) · [Design choices](https://github.com/victorhuii/tcp-http-server/blob/main/docs/DECISIONS.md) · [Evidence](https://github.com/victorhuii/tcp-http-server/blob/main/docs/PORTFOLIO.md)
+[Results demo](https://scene-ledger.pages.dev) · [Architecture](https://github.com/victorhuii/scene-ledger/blob/main/ARCHITECTURE.md) · [Evidence](https://github.com/victorhuii/scene-ledger/blob/main/docs/PORTFOLIO.md)
 
 ## More projects
 
@@ -52,6 +52,7 @@ Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-
 - **[MissionGuard](https://github.com/victorhuii/Spacecraft-Anomaly-Project)** — Historical NASA telemetry research comparing statistical detectors and LSTM forecasting in a full-stack dashboard. [Live app](https://spacecraft-anomaly-project.pages.dev).
 - **[Digit Sequence CNN](https://github.com/victorhuii/digit-sequence-cnn)** — CPU-trained fixed-slot MNIST sequence recognition with source-image isolation and length-specific evaluation. [Live app](https://digit-sequence-cnn.pages.dev).
 - **[Boston Housing Lab](https://github.com/victorhuii/boston-housing-lab)** — Historical regression comparing a baseline, decision tree, and random forest with training-only cross-validation. [Live app](https://boston-housing-lab.pages.dev).
+- **[Cross-language Search](https://github.com/victorhuii/cross-language-search)** — German-to-English BM25 retrieval with sparse IBM1 translation alignment and held-out relevance measurements. [Live app](https://cross-language-search.pages.dev).
 - **[Disaster Message Lab](https://github.com/victorhuii/disaster-message-lab)** — Duplicate-aware ETL and multilabel TF-IDF classification with validation thresholds and explicit label coverage. [Live app](https://disaster-message-lab.pages.dev).
 
 ### Software Engineering
@@ -60,8 +61,10 @@ Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-
 - **[Sentinel Workbench](https://github.com/victorhuii/sentinel-workbench)** — A local report, baseline and evidence-review workspace extending the MIT-licensed PortunusMCP Sentinel scanner. Attributed fork extension. [Results demo](https://sentinel-workbench-3ey.pages.dev).
 - **[Echo Canvas Lab](https://github.com/victorhuii/echo-canvas-lab)** — A local spatial-audio workbench with deterministic geometry, doorway routing, and revision-safe WebAudio controls. Independent educational recreation. [Live app](https://echo-canvas-lab.pages.dev).
 - **[CrossBeam Review](https://github.com/victorhuii/crossbeam-review)** — Evidence-linked local correction review with source-page quotes, human gates, and draft response exports. Attributed fork extension. [Results demo](https://crossbeam-review.pages.dev).
+- **[Raw TCP HTTP Server](https://github.com/victorhuii/tcp-http-server)** — Raw TCP HTTP/1.1 server with a bounded pthread pool and handwritten LZ77, fixed-Huffman DEFLATE, and gzip framing. [Browser lab](https://tcp-http-server.pages.dev).
 - **[RESP Cache](https://github.com/victorhuii/resp-cache)** — Toy Redis-style string cache with incremental RESP2, a non-blocking poll loop, pipelining and monotonic key expirations. [Browser lab](https://resp-cache.pages.dev).
 - **[Mini Unix Shell](https://github.com/victorhuii/unix-shell)** — Quote-aware Unix shell with fork/exec pipelines, ordered file-descriptor redirection and parent-state builtins. [Browser lab](https://unix-shell.pages.dev).
+- **[Transit Reconcile](https://github.com/victorhuii/transit-reconcile)** — Auditable trip reconciliation across archived MBTA Blue Line observations and historical GTFS schedules. [Results demo](https://transit-reconcile.pages.dev).
 
 ### Quant
 
